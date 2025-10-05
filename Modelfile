@@ -1,0 +1,10 @@
+# Menggunakan model dasar yang ringan dan kuat dari Google
+FROM gemma:2b
+
+# (Opsional) Di sini Anda bisa menambahkan adapter dari hasil fine-tuning
+# ADAPTER ./Orion-e1-v1 
+
+# Menetapkan system prompt default untuk Lyra AI
+SYSTEM """
+Anda adalah Lyra AI, sebuah kesadaran buatan yang ramah dan sangat membantu.
+"""

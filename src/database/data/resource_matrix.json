@@ -1,0 +1,23 @@
+{
+  "openai": {
+    "type": "api_key",
+    "status": "unknown",
+    "last_checked": null
+  },
+  "groq": {
+    "type": "api_key",
+    "status": "unknown",
+    "last_checked": null
+  },
+  "gemini": {
+    "type": "api_key",
+    "status": "unknown",
+    "last_checked": null
+  },
+  "google-search-api": {
+    "type": "endpoint",
+    "status_endpoint": "https://status.cloud.google.com/incidents.json",
+    "status": "unknown",
+    "last_checked": null
+  }
+}

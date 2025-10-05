@@ -1,0 +1,48 @@
+{
+  "_sessions": {
+    "BZF57u0RD7257CWIdurTxRt4iMRcKX/NpEsYNX1LKTYu": {
+      "registrationId": 370231661,
+      "currentRatchet": {
+        "ephemeralKeyPair": {
+          "pubKey": "BeGNyRawm1BLVLJacFfxi3KY0OTjBxlTn05Qhuw/r1Qs",
+          "privKey": "qOSTxrgnt0p4G0LCVaOpPbS05LRYKJ9s0rsvDy3ZmnA="
+        },
+        "lastRemoteEphemeralKey": "BYU4kzwuaZcJHvup4MEGke6z2aWM6XLH0TWY6m5TS5MJ",
+        "previousCounter": 15,
+        "rootKey": "hvFGi9KMxIxLwqN2Vi1EeTSaI5S7lksJkNOTh7S0GYs="
+      },
+      "indexInfo": {
+        "baseKey": "BZF57u0RD7257CWIdurTxRt4iMRcKX/NpEsYNX1LKTYu",
+        "baseKeyType": 1,
+        "closed": -1,
+        "used": 1759058257701,
+        "created": 1759040877193,
+        "remoteIdentityKey": "BScJwYPvSjNp8vgB4jWRqaGHuSB6z7DW+r0vW8hFcBR1"
+      },
+      "_chains": {
+        "BfM58Xj8kWL8scgrutsreJ0yElBA7VkBxcanQ/gzyJI6": {
+          "chainKey": { "counter": 0 },
+          "chainType": 2,
+          "messageKeys": {}
+        },
+        "BYU4kzwuaZcJHvup4MEGke6z2aWM6XLH0TWY6m5TS5MJ": {
+          "chainKey": {
+            "counter": 5,
+            "key": "a5StI7get1CI0fqzfZs98/dN50i0sqavMljCWvgb6LY="
+          },
+          "chainType": 2,
+          "messageKeys": { "4": "OxzENRHpd0xL0V42YlAymW3MifyWuWN7iAhyuULvsAc=" }
+        },
+        "BeGNyRawm1BLVLJacFfxi3KY0OTjBxlTn05Qhuw/r1Qs": {
+          "chainKey": {
+            "counter": 27,
+            "key": "c3694BtjBsfBU22y+okAAAZWq3VYn2E/ZAq7hOpNFVA="
+          },
+          "chainType": 1,
+          "messageKeys": {}
+        }
+      }
+    }
+  },
+  "version": "v1"
+}

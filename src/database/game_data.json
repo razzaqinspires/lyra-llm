@@ -1,0 +1,44 @@
+{
+    "locations": {
+        "Avanthale_Town_Square": {
+            "name": "Alun-Alun Kota Avanthale",
+            "description": "Pusat kota yang ramai, tempat para petualang berkumpul.",
+            "monsters": [],
+            "exits": ["Avanthale_Forest_Edge"]
+        },
+        "Avanthale_Forest_Edge": {
+            "name": "Pinggiran Hutan Avanthale",
+            "description": "Area di mana hutan liar bertemu dengan peradaban. Hati-hati!",
+            "monsters": ["Slime", "Wolf_Cub"],
+            "exits": ["Avanthale_Town_Square"]
+        }
+    },
+    "monsters": {
+        "Slime": {
+            "name": "Slime",
+            "level": 1,
+            "hp": 20,
+            "attack": 5,
+            "xp_reward": 10,
+            "drops": [{ "item_id": "slime_jelly", "chance": 0.5 }]
+        },
+        "Wolf_Cub": {
+            "name": "Anak Serigala",
+            "level": 2,
+            "hp": 35,
+            "attack": 8,
+            "xp_reward": 25,
+            "drops": [{ "item_id": "wolf_pelt", "chance": 0.3 }]
+        }
+    },
+    "items": {
+        "slime_jelly": {
+            "name": "Jeli Slime",
+            "description": "Bahan dasar untuk membuat ramuan."
+        },
+        "wolf_pelt": {
+            "name": "Kulit Anak Serigala",
+            "description": "Bahan kerajinan yang berguna."
+        }
+    }
+}
