@@ -1,11 +1,6 @@
-// ./src/utils/interactive_message_builder.js
-/**
- * Menciptakan pesan dengan tombol.
- * @param {string} text Teks utama pesan.
- * @param {Array<object>} buttons Array objek tombol, e.g., [{id: '1', text: 'Pilihan 1'}]
- * @param {string} footer Teks footer.
- * @returns {object} Objek pesan tombol untuk Baileys.
- */
+// src/utils/interactive_message_builder.js
+// Placeholder - Implementasi sesungguhnya bergantung pada kebutuhan GamePillar
+
 export function createButtonMessage(
   text,
   buttons,
@@ -25,4 +20,19 @@ export function createButtonMessage(
   };
 }
 
-// Di masa depan, kita bisa tambahkan createListMessage, dll. di sini
+// Ekspor createListMessage KOSONG untuk saat ini agar impor tidak gagal
+export function createListMessage(content) {
+  console.warn(
+    '[InteractiveMsgBuilder] createListMessage belum diimplementasikan sepenuhnya.'
+  );
+  // Kembalikan struktur pesan teks biasa sebagai fallback
+  let text = content.title + '\n\n' + content.text + '\n\nSections:\n';
+  content.sections.forEach((section) => {
+    text += `*${section.title}*\n`;
+    section.rows.forEach((row) => {
+      text += `- ${row.title}\n`;
+    });
+    text += '\n';
+  });
+  return { text: text + '(List belum aktif)' };
+}

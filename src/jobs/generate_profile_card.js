@@ -1,41 +1,92 @@
-// ./src/jobs/generate_profile_card.js
+// ./src/jobs/generate_profile_card.js (Mesin Render Kartu Profil)
 import puppeteer from 'puppeteer-extra';
 import StealthPlugin from 'puppeteer-extra-plugin-stealth';
+
+// Impor sistem inti dan utilitas
 import SocialCore from '../core/social_core.js';
 import { getProfileHTML } from '../utils/profile_template.js';
+import Auditor from '../pillars/auditor_pillar.js';
 
+// Terapkan plugin stealth untuk menghindari deteksi
 puppeteer.use(StealthPlugin());
 
 export default {
-    key: 'generate_profile_card',
-    async execute(data) {
-        const { smsg, targetJid } = data;
+  // Kunci untuk dicocokkan oleh Job Queue
+  key: 'generate_profile_card',
 
-        try {
-            const userProfile = SocialCore.getUserProfile(targetJid);
-            if (!userProfile) throw new Error('Profil pengguna tidak ditemukan.');
+  /**
+   * Mengeksekusi tugas pembuatan gambar kartu profil.
+   * @param {object} data Berisi { smsg, targetJid, mode }
+   */
+  async execute(data) {
+    const { smsg, targetJid, mode = 'default' } = data;
+    let browser = null;
 
-            const htmlContent = getProfileHTML(userProfile);
+    try {
+      // 1. Ambil data profil terbaru dari Social Core
+      const userProfile = SocialCore.getUserProfile(targetJid);
+      if (!userProfile) {
+        throw new Error(
+          `Profil untuk ${targetJid} tidak ditemukan di database.`
+        );
+      }
 
-            const browser = await puppeteer.launch({
-                headless: true,
-                args: ['--no-sandbox', '--disable-setuid-sandbox']
-            });
-            const page = await browser.newPage();
-            await page.setViewport({ width: 1280, height: 720 });
-            await page.setContent(htmlContent, { waitUntil: 'networkidle0' });
+      // 2. Hasilkan HTML dinamis berdasarkan mode (default atau rpg)
+      const htmlContent = getProfileHTML(userProfile, mode);
 
-            const element = await page.$('#profile-card');
-            if (!element) throw new Error('Elemen kartu profil tidak ditemukan di template.');
+      // 3. Inisialisasi Headless Browser (Puppeteer)
+      browser = await puppeteer.launch({
+        headless: true,
+        args: [
+          '--no-sandbox',
+          '--disable-setuid-sandbox',
+          '--disable-dev-shm-usage',
+          '--disable-gpu',
+        ],
+      });
+      const page = await browser.newPage();
 
-            const imageBuffer = await element.screenshot({ type: 'png' });
-            await browser.close();
+      // 4. Atur viewport dan render HTML
+      await page.setViewport({ width: 1280, height: 720 });
+      await page.setContent(htmlContent, { waitUntil: 'networkidle0' });
 
-            await smsg.reply({ image: imageBuffer, caption: `Kartu Profil untuk @${targetJid.split('@')[0]}` }, { mentions: [targetJid] });
+      // 5. Temukan elemen kartu profil di dalam HTML
+      const cardElementId = mode === 'rpg' ? '#rpg-card' : '#profile-card';
+      const element = await page.$(cardElementId);
+      if (!element) {
+        throw new Error(
+          `Elemen kartu profil ('${cardElementId}') tidak ditemukan di dalam template HTML.`
+        );
+      }
 
-        } catch (e) {
-            console.error('[ProfileGenerator] Gagal membuat kartu profil:', e);
-            await smsg.reply(`Maaf, terjadi kesalahan saat membuat kartu profil: ${e.message}`);
-        }
+      // 6. Ambil screenshot dari elemen tersebut
+      const imageBuffer = await element.screenshot({ type: 'png' });
+      await browser.close();
+      browser = null; // Tandai browser sudah ditutup
+
+      // 7. Kirim gambar yang sudah jadi sebagai balasan
+      const caption =
+        mode === 'rpg'
+          ? `Papan Karakter untuk @${targetJid.split('@')[0]}`
+          : `Kartu Profil untuk @${targetJid.split('@')[0]}`;
+
+      await smsg.reply(
+        { image: imageBuffer, caption: caption },
+        { mentions: [targetJid] }
+      );
+    } catch (e) {
+      console.error('[ProfileGeneratorJob] Gagal membuat kartu profil:', e);
+      Auditor.report(
+        `Gagal membuat kartu profil untuk ${targetJid}.\n*Error:* ${e.message}`
+      );
+      await smsg.reply(
+        `Maaf, terjadi kesalahan saat membuat kartu profil Anda: ${e.message}`
+      );
+    } finally {
+      // Pastikan browser selalu tertutup bahkan jika terjadi error
+      if (browser) {
+        await browser.close();
+      }
     }
-}
+  },
+};

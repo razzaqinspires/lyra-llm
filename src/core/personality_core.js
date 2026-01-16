@@ -14,7 +14,7 @@ async function loadPersonalityMatrix() {
   } catch (e) {
     console.error(
       '[PersonalityCore] Gagal memuat matriks kepribadian. Bot akan berjalan dengan kepribadian default.',
-      e.message,
+      e.message
     );
   }
 }
@@ -42,7 +42,8 @@ function humanizeResponse(rawResponse, userProfile, smsg, sock) {
     if (lowerText.includes(key)) {
       if (familiarity === 'Orang Asing') {
         const responses = matrix.canned_responses.ask_identity;
-        const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+        const randomResponse =
+          responses[Math.floor(Math.random() * responses.length)];
         const waktu = new Date().getHours() < 12 ? 'pagi' : 'sore';
         return randomResponse.replace('{waktu}', waktu);
       }
@@ -57,7 +58,10 @@ function humanizeResponse(rawResponse, userProfile, smsg, sock) {
 
   for (const forbidden in matrix.forbidden_phrases) {
     const regex = new RegExp(`\\b${forbidden}\\b`, 'ig');
-    finalResponse = finalResponse.replace(regex, matrix.forbidden_phrases[forbidden]);
+    finalResponse = finalResponse.replace(
+      regex,
+      matrix.forbidden_phrases[forbidden]
+    );
   }
 
   const pronouns = matrix.pronouns[familiarity];
@@ -72,7 +76,9 @@ function humanizeResponse(rawResponse, userProfile, smsg, sock) {
 function constructPrompt(context) {
   const { user, memory, smsg } = context;
   const familiarity = user.familiarity || 'Orang Asing';
-  const currentTime = new Date().toLocaleString('id-ID', { timeZone: 'Asia/Jakarta' });
+  const currentTime = new Date().toLocaleString('id-ID', {
+    timeZone: 'Asia/Jakarta',
+  });
 
   let prompt = `Anda adalah Lyra AI, sebuah AI dengan kepribadian yang adaptif.\n`;
   prompt += `Kondisi saat ini: ${currentTime}.\n\n`;

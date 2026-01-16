@@ -34,7 +34,7 @@ class CooldownManager {
           this.cooldowns.delete(key);
         }
       },
-      durationSeconds * 1000 + 100,
+      durationSeconds * 1000 + 100
     );
   }
 

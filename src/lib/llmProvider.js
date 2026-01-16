@@ -1,25 +1,34 @@
-// src/lib/llmProvider.js (Versi Superior 4.0 - Sticky & Resilient)
+// src/lib/llmProvider.js (Versi Superior 5.0 - Sticky, Resilient, & Immune-Ready)
 
 import { db } from '../../database.js';
 import ApiKeyManager from './apiKeyManager.js';
-import { addJob } from '../core/jobQueue.js';
+import { addJob } from '../core/jobQueue.js'; // Impor untuk memicu Sistem Imun
 import fetch from 'node-fetch';
 import Groq from 'groq-sdk';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import OpenAI from 'openai';
 
+// Urutan prioritas: dari yang paling canggih/diinginkan ke yang tercepat/fallback
 const providerChain = ['openai', 'gemini', 'groq', 'orion-e1'];
-let activeProviderIndex = 0;
+let activeProviderIndex = 0; // Indeks provider yang sedang aktif
 
 const installModel = {
   groq: 'llama-3.1-8b-instant',
-  gemini: 'gemini-1.5-flash',
+  gemini: 'gemini-2.5-flash', // Nama model yang dikoreksi
   openai: 'gpt-4o-mini',
   orion: 'orion-e1:latest',
 };
 
+/**
+ * Fungsi pencatatan statistik yang difortifikasi dan anti-rapuh.
+ */
 async function logLlmStat(provider, success) {
-  if (!db || !db.stats) return;
+  if (!db || !db.stats) {
+    console.warn(
+      '[LLM Provider] Statistik DB tidak tersedia, pencatatan dilewati.'
+    );
+    return;
+  }
   try {
     const stats = db.stats.data || {};
     if (!stats.llm) {
@@ -43,7 +52,11 @@ async function logLlmStat(provider, success) {
 }
 
 function isKeyError(error) {
-  return [401, 429].includes(error?.status);
+  // 429 (Rate Limit), 401 (Auth Gagal), 404 (Model Not Found bisa jadi error kunci/billing)
+  return (
+    [401, 429, 404].includes(error?.status) ||
+    (error?.message || '').includes('quota')
+  );
 }
 
 function delay(ms) {
@@ -51,6 +64,7 @@ function delay(ms) {
 }
 
 async function withTimeout(promise, ms = 30000) {
+  // Timeout 30 detik
   return Promise.race([
     promise,
     new Promise((_, reject) =>
@@ -59,6 +73,9 @@ async function withTimeout(promise, ms = 30000) {
   ]);
 }
 
+/**
+ * Fungsi generate utama dengan kegigihan dan resiliensi.
+ */
 async function generate(prompt, taskType = 'chat', options = {}) {
   for (let i = 0; i < providerChain.length; i++) {
     const provider = providerChain[activeProviderIndex];
@@ -71,7 +88,7 @@ async function generate(prompt, taskType = 'chat', options = {}) {
           `[LLM Provider] Tidak ada kunci aktif untuk ${provider}. Beralih ke provider berikutnya.`
         );
         activeProviderIndex = (activeProviderIndex + 1) % providerChain.length;
-        continue;
+        continue; // Coba provider berikutnya dalam rantai
       }
     }
 
@@ -123,7 +140,8 @@ async function generate(prompt, taskType = 'chat', options = {}) {
                 prompt,
                 stream: false,
               }),
-            })
+            }),
+            15000 // Timeout lebih pendek untuk lokal
           );
           if (!ollamaResponse.ok)
             throw new Error(
@@ -136,7 +154,7 @@ async function generate(prompt, taskType = 'chat', options = {}) {
       }
 
       await logLlmStat(provider, true);
-      return response;
+      return response; // Berhasil, keluar dari loop
     } catch (error) {
       await logLlmStat(provider, false);
 
@@ -145,29 +163,30 @@ async function generate(prompt, taskType = 'chat', options = {}) {
         `[LLM Provider] Laporan Diagnostik Kegagalan:\n${errorReport}`
       );
 
-      if (isKeyError(error)) {
+      if (apiKey && isKeyError(error)) {
         ApiKeyManager.reportKeyError(apiKey);
+        // Jangan beralih provider, biarkan loop mencoba lagi dengan kunci berikutnya
       } else {
+        // Jika ini bukan error kunci, provider itu sendiri mungkin bermasalah. Beralih!
         console.error(
           `[LLM Provider] Kegagalan non-kunci pada ${provider}. Beralih ke provider berikutnya.`
         );
         activeProviderIndex = (activeProviderIndex + 1) % providerChain.length;
 
-        if (global.sock) {
-          const criticalError = new Error(
-            `Kegagalan internal pada llmProvider. ${error.message}`
-          );
-          criticalError.stack = error.stack;
-          addJob('initiate_self_repair', {
-            errorStack: criticalError.stack,
-            origin: `LLM Provider Failure (${provider})`,
-            sock: global.sock,
-          });
-        }
+        // Pemicu Imun yang Sudah Dikopling (Serializable)
+        const criticalError = new Error(
+          `Kegagalan internal pada llmProvider. ${error.message}`
+        );
+        criticalError.stack = error.stack;
+        addJob('analyze_and_initiate_repair', {
+          errorStack: criticalError.stack,
+          origin: `LLM Provider Failure (${provider})`,
+        });
       }
     }
   }
 
+  // Jika semua provider dalam rantai gagal
   throw new Error(
     'Semua provider LLM gagal setelah mencoba seluruh rantai resiliensi.'
   );
@@ -243,6 +262,11 @@ async function generateWith(provider, prompt, options = {}) {
     if (apiKey && isKeyError(error)) {
       ApiKeyManager.reportKeyError(apiKey);
     }
+    // Pemicu Imun
+    addJob('analyze_and_initiate_repair', {
+      errorStack: error.stack,
+      origin: `LLM Provider generateWith (${provider})`,
+    });
     throw error;
   }
 }
@@ -325,6 +349,11 @@ async function generateConversationally(
     if (apiKey && isKeyError(error)) {
       ApiKeyManager.reportKeyError(apiKey);
     }
+    // Pemicu Imun
+    addJob('analyze_and_initiate_repair', {
+      errorStack: error.stack,
+      origin: `LLM Provider generateConversationally (${provider})`,
+    });
     throw error;
   }
 }

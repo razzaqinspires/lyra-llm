@@ -24,12 +24,21 @@ Balas HANYA dengan format JSON.
     const response = await llmProvider.generate(prompt, 'analysis');
     const result = extractJson(response);
 
-    if (result && result.new_information_found && Object.keys(result.updated_facts).length > 0) {
-      console.log(`[InsightPillar] Fakta baru ditemukan untuk ${userId}:`, result.updated_facts);
+    if (
+      result &&
+      result.new_information_found &&
+      Object.keys(result.updated_facts).length > 0
+    ) {
+      console.log(
+        `[InsightPillar] Fakta baru ditemukan untuk ${userId}:`,
+        result.updated_facts
+      );
       SocialCore.updateUserFacts(userId, result.updated_facts);
     }
   } catch (e) {
-    console.error(`[InsightPillar] Gagal memproses ekstraksi fakta untuk pesan: "${smsg.text}"`);
+    console.error(
+      `[InsightPillar] Gagal memproses ekstraksi fakta untuk pesan: "${smsg.text}"`
+    );
   }
 }
 

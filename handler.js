@@ -237,6 +237,11 @@ Contoh lain: {"intent": "salam"}`;
 }
 
 export default async function messageHandler(sock, m, { collection, db }) {
+  if (m.key.fromMe) {
+    // console.log(chalk.grey(`[Handler] Mengabaikan pesan dari diri sendiri (fromMe).`));
+    return;
+  }
+
   // --- FASE 1: PRA-PEMROSESAN & PURIFIKASI ABSOLUT ---
   if (
     messageCache.has(m.key.id) ||
@@ -298,6 +303,15 @@ export default async function messageHandler(sock, m, { collection, db }) {
   const userProfile = SocialCore.getUserProfile(smsg.sender);
   const relevantMemories = await MemoryPillar.retrieve(smsg.text, smsg.chat);
 
+  const serializableSmsg = {
+    text: smsg.text,
+    sender: smsg.sender,
+    chat: smsg.chat,
+    isGroup: smsg.isGroup,
+    pushName: smsg.pushName,
+    key: smsg.key, // Kunci pesan aman untuk diserialisasi
+  };
+
   const executionContext = {
     smsg,
     sock,
@@ -320,9 +334,9 @@ export default async function messageHandler(sock, m, { collection, db }) {
   };
 
   if (!smsg.sender.includes('@lid'))
-    MemoryPillar.store(smsg).catch(console.error);
-  if (!smsg.sender.includes('@lid')) addJob('extract_user_facts', { smsg });
-
+    MemoryPillar.store(smsg).catch(console.error); // 'smsg' utuh aman di sini (bukan job)
+  if (!smsg.sender.includes('@lid'))
+    addJob('extract_user_facts', { smsg: serializableSmsg }); // <-- Gunakan versi aman
   if (smsg.isGroup) {
     if (!global.chatCounts) global.chatCounts = {};
 
@@ -455,18 +469,16 @@ export default async function messageHandler(sock, m, { collection, db }) {
           error,
           duration,
         });
-        await smsg.reply(
-          `Terjadi kesalahan saat menjalankan perintah:\n*Pesan:* ${error.message}`
-        );
+        await smsg.reply(`Terjadi kesalahan:\n*Pesan:* ${error.message}`);
 
         if (
-          error.stack &&
-          !error.message.includes('izin') &&
-          !error.message.includes('jeda')
+          !error.message.toLowerCase().includes('izin ditolak') &&
+          !error.message.toLowerCase().includes('cooldown')
         ) {
-          Auditor.report(
-            `🔴 *ERROR EKSEKUSI PLUGIN*\n- Fitur: \`${requestedPlugin.name}\`\n- User: @${smsg.sender.split('@')[0]}\n- Error: ${error.message}`
-          );
+          addJob('analyze_and_initiate_repair', {
+            errorStack: error.stack,
+            origin: `Plugin: ${requestedPlugin.name}`,
+          });
         }
       }
     }
@@ -544,7 +556,7 @@ export default async function messageHandler(sock, m, { collection, db }) {
         addJob('generate_new_feature', {
           featureRequest: smsg.text,
           featureName: feature_name,
-          sock,
+          smsg: serializableSmsg, // Gunakan versi aman
         });
         break;
 
@@ -554,10 +566,8 @@ export default async function messageHandler(sock, m, { collection, db }) {
             'Pertanyaan yang bagus... Izinkan saya berpikir sejenak dan berkonsultasi dengan basis data pengetahuan saya.'
           );
           addJob('initiate_feature_dialogue', {
-            smsg,
-            sock,
-            collection,
-            db,
+            smsg: serializableSmsg, // Gunakan versi aman
+            // 'collection' dan 'db' akan dimuat oleh job handler jika perlu
           });
         }
         break;
@@ -586,10 +596,7 @@ export default async function messageHandler(sock, m, { collection, db }) {
             interactionTracker.set(smsg.chat, Date.now());
           } catch (error) {
             console.error('[Chat Responder] Gagal merespons obrolan:', error);
-
-            await smsg.reply(
-              'Maaf, sepertinya otak saya sedang butuh sedikit istirahat. Bisa kita lanjutkan nanti?'
-            );
+            await replyWithCooldown(smsg);
           }
         }
         break;
@@ -598,10 +605,9 @@ export default async function messageHandler(sock, m, { collection, db }) {
 
   IdeationPillar.addMessageToBatchAndTrigger(smsg);
   if (interactionTracker.has(smsg.chat)) {
-    // Disederhanakan
-    addJob('analyze_sentiment_and_reward', { text: smsg.text, sock });
+    addJob('analyze_sentiment_and_reward', { text: smsg.text }); // Hanya text (sudah benar)
   }
-  addJob('log_message_to_disk', { smsgObject: smsg });
+  addJob('log_message_to_disk', { smsgObject: serializableSmsg });
 
   // Pengamatan Diam (jika tidak ada aksi lain)
   if (smsg.isGroup && !isCommand) {
@@ -633,6 +639,22 @@ function isReplyingToBot(smsg, sock) {
     currentQuoted = currentQuoted.quoted; // Lanjut ke quoted berikutnya
   }
   return false;
+}
+
+const cooldownMap = new Map();
+const COOLDOWN_DURATION = 60 * 60 * 1000;
+
+async function replyWithCooldown(smsg) {
+  const chatId = smsg.chat;
+  const now = Date.now();
+  const lastTime = cooldownMap.get(chatId) || 0;
+
+  if (now - lastTime < COOLDOWN_DURATION) return; // masih cooldown
+
+  cooldownMap.set(chatId, now);
+  await smsg.reply(
+    'Maaf, sepertinya otak saya sedang butuh sedikit istirahat. Bisa kita lanjutkan nanti?'
+  );
 }
 
 loadPlugins();

@@ -1,28 +1,36 @@
-// Formatted by Razzaq-Formatter ✨
-
+// src/plugins/approve_repair.js
 import { addJob } from '../core/jobQueue.js';
+import { db } from '../../database.js'; // Impor db
 
 export default {
   name: 'approve_repair',
-  permissions: { apply: ['owner'] },
-  async execute(smsg, { args }) {
-    // Ambil args dari context
+  permission: 'owner',
+  category: 'owner',
+  async execute(smsg, { args, sock }) {
+    // Ambil sock dari context
     const repairId = args[0];
-    if (
-      !repairId ||
-      !global.pendingRepairs ||
-      !global.pendingRepairs[repairId]
-    ) {
+
+    const statsDB = db.stats;
+    let pendingRepairs = (await statsDB.get('pendingRepairs')) || {};
+
+    if (!repairId || !pendingRepairs[repairId]) {
       return smsg.reply('ID Perbaikan tidak valid atau sudah kedaluwarsa.');
     }
-    const repairTask = global.pendingRepairs[repairId];
+
+    const repairTask = pendingRepairs[repairId];
+
     await smsg.reply(
-      `Persetujuan diterima untuk ${repairId}. Memulai perbaikan...`
+      `Persetujuan diterima untuk ${repairId}. Memulai job perbaikan...`
     );
+
+    // Hapus 'sock' dari sini, 'attempt_self_repair' akan mengambilnya dari global
     addJob('attempt_self_repair', {
       ...repairTask,
-      sock: repairTask.sock, // Pastikan sock diteruskan
+      repairId: repairId, // Teruskan repairId untuk logging
     });
-    delete global.pendingRepairs[repairId];
+
+    // Tandai sebagai disetujui
+    repairTask.status = 'approved';
+    await statsDB.set('pendingRepairs', pendingRepairs);
   },
 };

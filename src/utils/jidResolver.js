@@ -1,6 +1,10 @@
 // Formatted by Razzaq-Formatter ✨
 
-import { jidDecode, jidNormalizedUser, areJidsSameUser } from '@whiskeysockets/baileys';
+import {
+  jidDecode,
+  jidNormalizedUser,
+  areJidsSameUser,
+} from '@whiskeysockets/baileys';
 
 export async function resolveJid(rawJid, sock, groupId) {
   if (!rawJid) return rawJid;
@@ -42,7 +46,9 @@ export async function getName(rawJid, sock, options = {}) {
 
   if (store && store.contacts && store.contacts[jid]) {
     const contact = store.contacts[jid];
-    return contact.name || contact.verifiedName || contact.notify || 'Tanpa Nama';
+    return (
+      contact.name || contact.verifiedName || contact.notify || 'Tanpa Nama'
+    );
   }
 
   const decoded = jidDecode(jid) || {};

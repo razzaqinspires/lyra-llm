@@ -24,7 +24,9 @@ export default {
     try {
       const noteId = await db.notes.insert({ text: note, user: smsg.sender });
 
-      await smsg.reply(`Catatan tersimpan dengan ID: ${noteId}. \nIsi: ${note}`);
+      await smsg.reply(
+        `Catatan tersimpan dengan ID: ${noteId}. \nIsi: ${note}`
+      );
 
       events.emit('featureUsed', {
         user: smsg.sender,
@@ -32,7 +34,9 @@ export default {
         noteId,
       });
     } catch (error) {
-      await smsg.reply('Terjadi kesalahan saat menyimpan catatan. Mohon coba lagi.');
+      await smsg.reply(
+        'Terjadi kesalahan saat menyimpan catatan. Mohon coba lagi.'
+      );
       console.error('[Catatan] Kesalahan saat menyimpan catatan:', error);
     }
   },

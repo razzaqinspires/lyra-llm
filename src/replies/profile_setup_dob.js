@@ -8,7 +8,9 @@ export default {
   async execute(smsg, sessionData) {
     const dobText = smsg.text.trim();
     if (!/^\d{4}-\d{2}-\d{2}$/.test(dobText)) {
-      smsg.reply('Format tanggal lahir salah. Gunakan *YYYY-MM-DD*. Contoh: 2001-12-31.');
+      smsg.reply(
+        'Format tanggal lahir salah. Gunakan *YYYY-MM-DD*. Contoh: 2001-12-31.'
+      );
       return false;
     }
 
@@ -26,7 +28,7 @@ export default {
     profile.profile.isSetup = true;
 
     await smsg.reply(
-      `✅ Tanggal lahir diatur!\nZodiak Anda: *${profile.profile.zodiac}*\nRas Anda: *${profile.profile.race}*\n\nProfil Anda telah selesai dibuat! Menghasilkan kartu profil...`,
+      `✅ Tanggal lahir diatur!\nZodiak Anda: *${profile.profile.zodiac}*\nRas Anda: *${profile.profile.race}*\n\nProfil Anda telah selesai dibuat! Menghasilkan kartu profil...`
     );
 
     addJob('generate_profile_card', {

@@ -16,6 +16,9 @@ async function initiateSelfRepair(errorStack, origin, sock) {
     return;
   }
   const repairId = `repair-${Date.now()}`;
+  // --- PENINGKATAN: Ekstrak dan Simpan Path ---
+  const filePath = errorStack.match(/file:\/\/(.*?\.js):\d+:\d+/)?.[1];
+  // --- AKHIR PENINGKATAN ---
   const report =
     `*Sistem Imun Mendeteksi Anomali Kritis*\n\n` +
     `*Asal Error:* \`${origin}\`\n` +
@@ -25,25 +28,13 @@ async function initiateSelfRepair(errorStack, origin, sock) {
 
   Auditor.reportWith(sock, report);
 
-  if (config.immuneSystem?.autonomous_self_healing) {
-    Auditor.report(
-      'Mode Penyembuhan Diri Otonom: AKTIF. Memulai prosedur perbaikan secara otomatis...'
-    );
-    // Langsung tambahkan pekerjaan untuk mencoba memperbaiki
-    addJob('attempt_self_repair', { errorStack, origin });
-  } else {
-    global.pendingRepairs = global.pendingRepairs || {};
-    global.pendingRepairs[repairId] = {
-      errorStack,
-      origin,
-      sock,
-    };
-    Auditor.report(
-      'Mode Penyembuhan Diri Otonom: NONAKTIF. Diperlukan intervensi manual dari Pengembang.'
-    );
-  }
+  global.pendingRepairs = global.pendingRepairs || {};
+  // --- PENINGKATAN: Simpan filePath jika ditemukan ---
+  global.pendingRepairs[repairId] = { errorStack, origin, sock, filePath };
 }
-async function attemptSelfRepair(errorStack, origin) {
+
+async function attemptSelfRepair(errorStack, origin, data, sock) {
+  // Changed 3rd parameter to 'data'
   if (!sock) {
     Auditor.report(
       `☢️ *Kegagalan Sistem Imun Kritis: Koneksi (sock) tidak tersedia saat attemptSelfRepair.*`
@@ -51,44 +42,63 @@ async function attemptSelfRepair(errorStack, origin) {
     console.error(
       '[ImmunePillar] FATAL: sock is not defined during self-repair attempt.'
     );
-    return false; // Kembalikan status kegagalan
+    return false;
   }
 
   Auditor.report(
-    `Izin perbaikan diri diterima. Memulai siklus debug mandiri...`
+    `Izin perbaikan diri diterima. Memulai siklus debug mandiri untuk anomali: ${origin}`
   );
 
-  // Jika filePath tidak disediakan, coba ekstrak dari stack trace
+  // --- PENINGKATAN: Fleksibel dalam menentukan path ---
+  // Coba dapatkan path dari data job ('filePath' or 'quarantinePath'),
+  // atau fallback ke ekstraksi dari stack trace.
   const targetPath =
-    filePath || errorStack.match(/file:\/\/(.*?\.js):\d+:\d+/)?.[1];
+    data?.filePath ||
+    data?.quarantinePath ||
+    errorStack.match(/file:\/\/(.*?\.js):\d+:\d+/)?.[1];
+
   if (!targetPath) {
     Auditor.report(
-      `❌ Perbaikan Gagal: Tidak dapat menentukan path file target dari stack error.`
+      `❌ Perbaikan Gagal: Tidak dapat menentukan path file target.`
+    );
+    console.error(
+      '[ImmunePillar] Failed to determine target file path from stack or job data.'
+    );
+    return false;
+  }
+  // --- AKHIR PENINGKATAN ---
+
+  Auditor.report(`🎯 Target perbaikan: \`${path.basename(targetPath)}\``);
+
+  let originalCode;
+  try {
+    originalCode = await fs.readFile(targetPath, 'utf-8');
+  } catch (readError) {
+    Auditor.report(
+      `❌ Perbaikan Gagal: Tidak dapat membaca file target \`${path.basename(targetPath)}\`. Error: ${readError.message}`
     );
     return false;
   }
 
-  const originalCode = await fs.readFile(targetPath, 'utf-8');
-
-  // --- Pencadangan sekarang menggunakan 'sock' yang valid ---
+  // --- Pencadangan ---
   const backupName = `backup-pre-repair-${Date.now()}.zip`;
   Auditor.report(`Mencadangkan seluruh proyek ke \`${backupName}\`...`);
   try {
     await util.promisify(exec)(
-      `zip -r ${backupName} . -x "node_modules/*" -x "session/*" "backups/*"`
+      `zip -qr ${backupName} . -x "node_modules/*" "session/*" "backups/*"`
     );
-    // Kirim file backup ke owner menggunakan koneksi yang sekarang tersedia
     await sock.sendMessage(config.owner[0] + '@s.whatsapp.net', {
       document: { stream: fs.createReadStream(backupName) },
       fileName: backupName,
     });
-    await fs.unlink(backupName); // Hapus file zip setelah dikirim
+    await fs.unlink(backupName);
   } catch (e) {
     Auditor.report(
-      `⚠️ Peringatan: Gagal membuat atau mengirim cadangan darurat. Melanjutkan perbaikan dengan risiko... Error: ${e.message}`
+      `⚠️ Peringatan: Gagal membuat/mengirim cadangan darurat. Error: ${e.message}`
     );
   }
 
+  // --- Logika Perbaikan dengan LLM ---
   const prompt = `Anda adalah Lyra AI dalam mode perbaikan diri. Error kritis terjadi.
 Tugas Anda:
 1. Analisis kode sumber yang menyebabkan error.
@@ -107,30 +117,38 @@ ${errorStack}
 \`\`\`
 
 --- KODE BARU YANG SUDAH DIPERBAIKI ---`;
-
-  const fixedCode = await llmProvider.generate(prompt, 'self_repair');
-
-  const tempFilePath = `${filePath}.tmp`;
-  await fs.writeFile(tempFilePath, extractCode(fixedCode), 'utf-8');
-
-  Auditor.report(`Menjalankan tes validasi pada perbaikan...`);
   try {
-    await import(`file://${tempFilePath}?v=${Date.now()}`);
-    Auditor.report(`✅ Tes validasi LULUS.`);
+    const fixedCodeRaw = await llmProvider.generate(prompt, 'self_repair');
+    const fixedCode = extractCode(fixedCodeRaw);
+    if (!fixedCode)
+      throw new Error('LLM gagal menghasilkan blok kode yang valid.');
 
-    await fs.rename(tempFilePath, filePath);
+    const tempFilePath = `${targetPath}.${Date.now()}.tmp`;
+    await fs.writeFile(tempFilePath, fixedCode, 'utf-8');
+
+    // Validasi sintaks sederhana (import test)
+    Auditor.report(`🔬 Menjalankan tes validasi sintaks pada perbaikan...`);
+    try {
+      await import(`file://${tempFilePath}?v=${Date.now()}`);
+      Auditor.report(`✅ Tes validasi sintaks LULUS.`);
+      await fs.rename(tempFilePath, targetPath);
+      Auditor.report(
+        `✅ Perbaikan diri berhasil diterapkan pada \`${path.basename(targetPath)}\`. Disarankan restart.`
+      );
+      return true; // Perbaikan berhasil
+    } catch (testError) {
+      Auditor.report(
+        `❌ Tes validasi GAGAL. Perbaikan dibatalkan.\n*Error:* ${testError.message}`
+      );
+      await fs.unlink(tempFilePath);
+      return false; // Perbaikan gagal
+    }
+  } catch (repairError) {
     Auditor.report(
-      `Perbaikan diri berhasil diterapkan pada \`${path.basename(filePath)}\`. Disarankan restart.`
+      `❌ Proses perbaikan diri gagal total: ${repairError.message}`
     );
-  } catch (testError) {
-    Auditor.report(
-      `❌ Tes validasi GAGAL. Perbaikan dibatalkan.\n*Error:* ${testError.message}`
-    );
-    await fs.unlink(tempFilePath);
+    return false; // Perbaikan gagal
   }
 }
 
-export default {
-  initiateSelfRepair,
-  attemptSelfRepair,
-};
+export default { initiateSelfRepair, attemptSelfRepair };

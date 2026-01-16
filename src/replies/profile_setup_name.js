@@ -15,7 +15,7 @@ export default {
     profile.profile.fullName = fullName;
 
     await smsg.reply(
-      `Nama berhasil diatur: *${fullName}*.\n\nSekarang, masukkan tanggal lahir Anda dengan format *YYYY-MM-DD* (contoh: 1995-08-17).`,
+      `Nama berhasil diatur: *${fullName}*.\n\nSekarang, masukkan tanggal lahir Anda dengan format *YYYY-MM-DD* (contoh: 1995-08-17).`
     );
 
     session[smsg.chat].expecting = 'profile_setup_dob';

@@ -38,7 +38,8 @@ export default {
   },
 
   async execute(sock, smsg, { db, session, events, collection, command }) {
-    if (!smsg.isGroup) return smsg.reply('Perintah ini hanya dapat digunakan di dalam grup.');
+    if (!smsg.isGroup)
+      return smsg.reply('Perintah ini hanya dapat digunakan di dalam grup.');
 
     try {
       await smsg.reply('🔍 Menganalisis informasi grup, mohon tunggu...');
@@ -67,14 +68,20 @@ export default {
 
       const totalMembers = metadata.participants.length;
       let registeredCount = 0;
-      metadata.participants.forEach((p) => isUserRegistered(p.id.split('@')[0]) && registeredCount++);
+      metadata.participants.forEach(
+        (p) => isUserRegistered(p.id.split('@')[0]) && registeredCount++
+      );
 
       groupInfoText += `\n*Total Anggota:* ${totalMembers}\n`;
       groupInfoText += `*Anggota Teregistrasi:* ${registeredCount} / ${totalMembers}\n`;
       groupInfoText += `*Anggota Keluar:* (Data tidak tersedia)\n`;
 
-      const admins = metadata.participants.filter((p) => p.admin).map((p) => `@${p.id.split('@')[0]}`);
-      const superAdmin = admins.find((admin) => admin === `@${metadata.owner.split('@')[0]}`);
+      const admins = metadata.participants
+        .filter((p) => p.admin)
+        .map((p) => `@${p.id.split('@')[0]}`);
+      const superAdmin = admins.find(
+        (admin) => admin === `@${metadata.owner.split('@')[0]}`
+      );
 
       groupInfoText += `\n*Super Admin:* ${superAdmin || 'Tidak Ditemukan'}\n`;
       groupInfoText += `*Admin Lain:* ${admins.filter((admin) => admin !== superAdmin).join(', ') || 'Tidak ada'}\n`;
@@ -114,7 +121,9 @@ export default {
       });
     } catch (e) {
       console.error('[GroupInfo] Error:', e);
-      await smsg.reply('Maaf, terjadi kesalahan saat mengambil informasi grup.');
+      await smsg.reply(
+        'Maaf, terjadi kesalahan saat mengambil informasi grup.'
+      );
     }
   },
 };

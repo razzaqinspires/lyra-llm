@@ -19,12 +19,16 @@ export default {
   async execute(sock, smsg, { args }) {
     const fullRequest = args.join(' ');
     if (!fullRequest) {
-      return smsg.reply('Penggunaan: .ingatkan <durasi> untuk <tugas>\nContoh: .ingatkan 10 menit untuk cek email');
+      return smsg.reply(
+        'Penggunaan: .ingatkan <durasi> untuk <tugas>\nContoh: .ingatkan 10 menit untuk cek email'
+      );
     }
 
     const durationMatch = fullRequest.match(/(.*?)\s+untuk\s+(.*)/i);
     if (!durationMatch) {
-      return smsg.reply('Format salah. Gunakan: .ingatkan <durasi> untuk <tugas>');
+      return smsg.reply(
+        'Format salah. Gunakan: .ingatkan <durasi> untuk <tugas>'
+      );
     }
 
     const durationText = durationMatch[1];
@@ -32,14 +36,18 @@ export default {
 
     const duration = parseSimpleDuration(durationText);
     if (!duration) {
-      return smsg.reply(`Saya tidak mengerti durasi "${durationText}". Coba gunakan "detik", "menit", atau "jam".`);
+      return smsg.reply(
+        `Saya tidak mengerti durasi "${durationText}". Coba gunakan "detik", "menit", atau "jam".`
+      );
     }
 
     if (duration.durationMs < 5000) {
       return smsg.reply('Durasi pengingat minimal adalah 5 detik.');
     }
 
-    await smsg.reply(`Baik, Profesor. Saya akan mengingatkan Anda tentang "${reminderText}" dalam ${durationText}.`);
+    await smsg.reply(
+      `Baik, Profesor. Saya akan mengingatkan Anda tentang "${reminderText}" dalam ${durationText}.`
+    );
 
     setTimeout(() => {
       sendReminder({

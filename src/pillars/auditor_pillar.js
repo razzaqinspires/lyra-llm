@@ -7,10 +7,16 @@ function initialize(sock, jid) {
   sockInstance = sock;
   warRoomJid = jid;
   if (warRoomJid) {
-    console.log(`[Auditor] Pilar Auditor aktif. Semua laporan akan dikirim ke: ${warRoomJid}`);
-    report('Pilar Auditor telah diinisialisasi dan terhubung ke ruang rapat ini. Sistem aktif.');
+    console.log(
+      `[Auditor] Pilar Auditor aktif. Semua laporan akan dikirim ke: ${warRoomJid}`
+    );
+    report(
+      'Pilar Auditor telah diinisialisasi dan terhubung ke ruang rapat ini. Sistem aktif.'
+    );
   } else {
-    console.log('[Auditor] Pilar Auditor siaga (tidak ada ruang rapat yang dikonfigurasi).');
+    console.log(
+      '[Auditor] Pilar Auditor siaga (tidak ada ruang rapat yang dikonfigurasi).'
+    );
   }
 }
 
@@ -25,7 +31,10 @@ async function report(message) {
       text: formattedMessage,
     });
   } catch (e) {
-    console.error(`[Auditor] Gagal mengirim laporan ke Ruang Rapat:`, e.message);
+    console.error(
+      `[Auditor] Gagal mengirim laporan ke Ruang Rapat:`,
+      e.message
+    );
   }
 }
 

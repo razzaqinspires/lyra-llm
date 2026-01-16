@@ -25,8 +25,10 @@ export function getZodiacSign(day, month) {
   if ((month == 7 && day >= 23) || (month == 8 && day <= 22)) return 'Leo';
   if ((month == 8 && day >= 23) || (month == 9 && day <= 22)) return 'Virgo';
   if ((month == 9 && day >= 23) || (month == 10 && day <= 22)) return 'Libra';
-  if ((month == 10 && day >= 23) || (month == 11 && day <= 21)) return 'Scorpio';
-  if ((month == 11 && day >= 22) || (month == 12 && day <= 21)) return 'Sagittarius';
+  if ((month == 10 && day >= 23) || (month == 11 && day <= 21))
+    return 'Scorpio';
+  if ((month == 11 && day >= 22) || (month == 12 && day <= 21))
+    return 'Sagittarius';
   return 'Capricorn';
 }
 
@@ -43,7 +45,11 @@ export function calculateAgeAndBirthday(dobString) {
     age--;
   }
 
-  let nextBirthday = new Date(today.getFullYear(), dob.getMonth(), dob.getDate());
+  let nextBirthday = new Date(
+    today.getFullYear(),
+    dob.getMonth(),
+    dob.getDate()
+  );
   if (today > nextBirthday) {
     nextBirthday.setFullYear(today.getFullYear() + 1);
   }

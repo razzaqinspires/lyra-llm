@@ -8,24 +8,25 @@ import { addJob } from '../core/jobQueue.js';
 const XP_PER_LEVEL = 350;
 
 function calculateLevel(xp) {
-    return Math.floor(xp / XP_PER_LEVEL);
+  return Math.floor(xp / XP_PER_LEVEL);
 }
 
 function getLevelProgress(xp) {
-    const currentLevelXp = xp % XP_PER_LEVEL;
-    return (currentLevelXp / XP_PER_LEVEL) * 100;
+  const currentLevelXp = xp % XP_PER_LEVEL;
+  return (currentLevelXp / XP_PER_LEVEL) * 100;
 }
 
 async function generateLevelUpImage(userId) {
-    const user = SocialCore.getUserProfile(userId);
-    const level = calculateLevel(user.xp);
-    const progress = getLevelProgress(user.xp);
+  const user = SocialCore.getUserProfile(userId);
+  const level = calculateLevel(user.xp);
+  const progress = getLevelProgress(user.xp);
 
-    const W = 1080, H = 300;
-    const barHeight = 40;
-    const progressWidth = Math.floor((W - 160) * (progress / 100));
+  const W = 1080,
+    H = 300;
+  const barHeight = 40;
+  const progressWidth = Math.floor((W - 160) * (progress / 100));
 
-    const svg = `
+  const svg = `
     <svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -42,30 +43,33 @@ async function generateLevelUpImage(userId) {
       <rect x="80" y="${H - 80 - barHeight}" width="${progressWidth}" height="${barHeight}" fill="url(#grad)" rx="20"/>
     </svg>
     `;
-    return sharp(Buffer.from(svg)).png().toBuffer();
+  return sharp(Buffer.from(svg)).png().toBuffer();
 }
 
 function checkProgress(userId, oldXp, newXp, smsg, sock) {
-    // Hanya proses notifikasi di grup
-    if (!smsg.isGroup) return;
+  // Hanya proses notifikasi di grup
+  if (!smsg.isGroup) return;
 
-    const oldLevel = calculateLevel(oldXp);
-    const newLevel = calculateLevel(newXp);
-    
-    if (newLevel > oldLevel) {
-        // LEVEL UP!
-        addJob('send_levelup_notification', { userId, smsgData: { chat: smsg.chat } });
-    } else {
-        // Cek threshold 80%
-        const oldProgress = getLevelProgress(oldXp);
-        const newProgress = getLevelProgress(newXp);
-        
-        if (oldProgress < 80 && newProgress >= 80) {
-            const user = SocialCore.getUserProfile(userId);
-            const message = `🔥 *PERHATIAN* 🔥\n@${userId.split('@')[0]} hampir mencapai *Level ${newLevel + 1}*! Teruslah berinteraksi!`;
-            sock.sendMessage(smsg.chat, { text: message, mentions: [userId] });
-        }
+  const oldLevel = calculateLevel(oldXp);
+  const newLevel = calculateLevel(newXp);
+
+  if (newLevel > oldLevel) {
+    // LEVEL UP!
+    addJob('send_levelup_notification', {
+      userId,
+      smsgData: { chat: smsg.chat },
+    });
+  } else {
+    // Cek threshold 80%
+    const oldProgress = getLevelProgress(oldXp);
+    const newProgress = getLevelProgress(newXp);
+
+    if (oldProgress < 80 && newProgress >= 80) {
+      const user = SocialCore.getUserProfile(userId);
+      const message = `🔥 *PERHATIAN* 🔥\n@${userId.split('@')[0]} hampir mencapai *Level ${newLevel + 1}*! Teruslah berinteraksi!`;
+      sock.sendMessage(smsg.chat, { text: message, mentions: [userId] });
     }
+  }
 }
 
 export default { checkProgress, generateLevelUpImage };

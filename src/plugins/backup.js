@@ -20,7 +20,9 @@ async function ensureBackupDir() {
 async function getBackupList() {
   await ensureBackupDir();
   const files = await fs.readdir(BACKUP_DIR);
-  return files.filter((file) => file.endsWith('.zip')).sort((a, b) => b.localeCompare(a));
+  return files
+    .filter((file) => file.endsWith('.zip'))
+    .sort((a, b) => b.localeCompare(a));
 }
 
 export default {
@@ -36,10 +38,14 @@ export default {
 
       switch (subCommand) {
         case 'create':
-          const backupType = flags.codeonly ? 'code' : flags.dataonly ? 'data' : 'full';
+          const backupType = flags.codeonly
+            ? 'code'
+            : flags.dataonly
+              ? 'data'
+              : 'full';
 
           await smsg.reply(
-            `Memulai Protokol Pelestarian Eksistensi...\nJenis Cadangan: *${backupType.toUpperCase()}*\nMohon tunggu, proses ini mungkin memakan waktu.`,
+            `Memulai Protokol Pelestarian Eksistensi...\nJenis Cadangan: *${backupType.toUpperCase()}*\nMohon tunggu, proses ini mungkin memakan waktu.`
           );
 
           const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
@@ -82,20 +88,27 @@ export default {
           const fileSize = (stats.size / (1024 * 1024)).toFixed(2);
 
           return smsg.reply(
-            `✅ Pelestarian Eksistensi Berhasil.\n\n*File:* \`${zipFileName}\`\n*Ukuran:* ${fileSize} MB\n\nAnda dapat mengambilnya dengan perintah:\n\`.backup send ${zipFileName}\``,
+            `✅ Pelestarian Eksistensi Berhasil.\n\n*File:* \`${zipFileName}\`\n*Ukuran:* ${fileSize} MB\n\nAnda dapat mengambilnya dengan perintah:\n\`.backup send ${zipFileName}\``
           );
 
         case 'list':
           const backups = await getBackupList();
           if (backups.length === 0) {
-            return smsg.reply('Arsip Pelestarian kosong. Tidak ada cadangan yang ditemukan.');
+            return smsg.reply(
+              'Arsip Pelestarian kosong. Tidak ada cadangan yang ditemukan.'
+            );
           }
-          const listText = backups.map((file, i) => `${i + 1}. \`${file}\``).join('\n');
+          const listText = backups
+            .map((file, i) => `${i + 1}. \`${file}\``)
+            .join('\n');
           return smsg.reply('*Arsip Pelestarian Eksistensi:*\n\n' + listText);
 
         case 'send':
           const fileToSend = args.slice(1).join(' ');
-          if (!fileToSend) return smsg.reply('Sebutkan nama file cadangan yang ingin dikirim.');
+          if (!fileToSend)
+            return smsg.reply(
+              'Sebutkan nama file cadangan yang ingin dikirim.'
+            );
 
           if (fileToSend.includes('/') || fileToSend.includes('..')) {
             return smsg.reply('Nama file tidak valid.');
@@ -113,12 +126,17 @@ export default {
               mimetype: 'application/zip',
             });
           } catch {
-            return smsg.reply(`Artefak \`${fileToSend}\` tidak ditemukan di arsip.`);
+            return smsg.reply(
+              `Artefak \`${fileToSend}\` tidak ditemukan di arsip.`
+            );
           }
 
         case 'delete':
           const fileToDelete = args.slice(1).join(' ');
-          if (!fileToDelete) return smsg.reply('Sebutkan nama file cadangan yang ingin dihapus.');
+          if (!fileToDelete)
+            return smsg.reply(
+              'Sebutkan nama file cadangan yang ingin dihapus.'
+            );
 
           if (fileToDelete.includes('/') || fileToDelete.includes('..')) {
             return smsg.reply('Nama file tidak valid.');
@@ -128,17 +146,25 @@ export default {
           try {
             await fs.access(filePathToDelete);
             await fs.unlink(filePathToDelete);
-            return smsg.reply(`✅ Artefak \`${fileToDelete}\` telah berhasil dihapus dari arsip.`);
+            return smsg.reply(
+              `✅ Artefak \`${fileToDelete}\` telah berhasil dihapus dari arsip.`
+            );
           } catch {
-            return smsg.reply(`Artefak \`${fileToDelete}\` tidak ditemukan di arsip.`);
+            return smsg.reply(
+              `Artefak \`${fileToDelete}\` tidak ditemukan di arsip.`
+            );
           }
 
         default:
-          return smsg.reply('Sub-perintah tidak dikenali. Gunakan: `create`, `list`, `send`, `delete`.');
+          return smsg.reply(
+            'Sub-perintah tidak dikenali. Gunakan: `create`, `list`, `send`, `delete`.'
+          );
       }
     } catch (error) {
       console.error('[BackupProtocol] Kegagalan Kritis:', error);
-      return smsg.reply(`❌ Protokol Pelestarian Gagal.\n*Pesan:* ${error.message}`);
+      return smsg.reply(
+        `❌ Protokol Pelestarian Gagal.\n*Pesan:* ${error.message}`
+      );
     }
   },
 };

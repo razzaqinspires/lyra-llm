@@ -30,9 +30,13 @@ export default {
     const latency = performance.now() - startTime;
 
     // Mengedit pesan awal untuk respons yang lebih bersih
-    await sock.sendMessage(smsg.chat, {
-      text: `SSM TSS completed! 🎉\nProcessing Time: ${processingTime} ms\nTotal Latency: ${latency.toFixed(2)} ms`,
-    }, { edit: sentMsg.key }); // Gunakan edit
+    await sock.sendMessage(
+      smsg.chat,
+      {
+        text: `SSM TSS completed! 🎉\nProcessing Time: ${processingTime} ms\nTotal Latency: ${latency.toFixed(2)} ms`,
+      },
+      { edit: sentMsg.key }
+    ); // Gunakan edit
 
     events.emit('featureUsed', {
       user: smsg.sender,

@@ -44,7 +44,10 @@ export class HyperShardDBManager extends DatabaseManager {
 
     this.SHARD_DIMENSIONS = this.#options.SHARD_DIMENSIONS;
 
-    this.#shardDirectory = path.join(path.dirname(this.dbPath), dbName.replace(/\.jsonl$/i, '_shards'));
+    this.#shardDirectory = path.join(
+      path.dirname(this.dbPath),
+      dbName.replace(/\.jsonl$/i, '_shards')
+    );
 
     this.#mutationStream = new EventEmitter();
     this.#metrics = {
@@ -63,7 +66,8 @@ export class HyperShardDBManager extends DatabaseManager {
     this.#shardLocks = new Map();
     this.#shardIndices = new Map();
 
-    this.#hmacSecret = this.#options.hmacSecret || crypto.randomBytes(32).toString('hex');
+    this.#hmacSecret =
+      this.#options.hmacSecret || crypto.randomBytes(32).toString('hex');
 
     this.#running = true;
 
@@ -78,9 +82,11 @@ export class HyperShardDBManager extends DatabaseManager {
   }
 
   _calculateShardKey(jid) {
-    if (!jid || typeof jid !== 'string') throw new Error('JID harus berupa string.');
+    if (!jid || typeof jid !== 'string')
+      throw new Error('JID harus berupa string.');
     const hash = crypto.createHash('sha256').update(jid).digest('hex');
-    const shardIndex = parseInt(hash.substring(0, 6), 16) % this.SHARD_DIMENSIONS;
+    const shardIndex =
+      parseInt(hash.substring(0, 6), 16) % this.SHARD_DIMENSIONS;
     return `shard_${shardIndex.toString().padStart(4, '0')}.jsonl`;
   }
 
@@ -89,7 +95,10 @@ export class HyperShardDBManager extends DatabaseManager {
   }
 
   _indexPathFor(shardKey) {
-    return path.join(this.#shardDirectory, `${shardKey}.${this.#options.INDEX_FILENAME}`);
+    return path.join(
+      this.#shardDirectory,
+      `${shardKey}.${this.#options.INDEX_FILENAME}`
+    );
   }
 
   _hmacFor(obj) {
@@ -115,7 +124,8 @@ export class HyperShardDBManager extends DatabaseManager {
       entry.accessCount = (entry.accessCount || 0) + 1;
       entry.lastAccess = now;
 
-      entry.weight = entry.accessCount / Math.max(1, (now - entry.createdAt) / 1000);
+      entry.weight =
+        entry.accessCount / Math.max(1, (now - entry.createdAt) / 1000);
       entry.data = data ?? entry.data;
       this.#quantumCache.set(jid, entry);
       return entry;
@@ -141,11 +151,17 @@ export class HyperShardDBManager extends DatabaseManager {
       weight: e.weight || 0,
     }));
     arr.sort((a, b) => a.weight - b.weight);
-    const toRemove = arr.slice(0, Math.min(this.#options.CACHE_EVICT_BATCH, arr.length));
+    const toRemove = arr.slice(
+      0,
+      Math.min(this.#options.CACHE_EVICT_BATCH, arr.length)
+    );
     for (const r of toRemove) {
       this.#quantumCache.delete(r.jid);
     }
-    this._log('info', `Cache evicted ${toRemove.length} entries (size now ${this.#quantumCache.size}).`);
+    this._log(
+      'info',
+      `Cache evicted ${toRemove.length} entries (size now ${this.#quantumCache.size}).`
+    );
   }
 
   async #enqueueShardWrite(shardKey, fn) {
@@ -156,7 +172,7 @@ export class HyperShardDBManager extends DatabaseManager {
     });
     this.#shardLocks.set(
       shardKey,
-      prev.then(() => next),
+      prev.then(() => next)
     );
 
     try {
@@ -214,13 +230,22 @@ export class HyperShardDBManager extends DatabaseManager {
             attempt += 1;
             this.#metrics.writesFailed += 1;
             this.#metrics.lastError = String(err);
-            this._log('error', `Write attempt ${attempt} failed for ${shardPath}:`, err.message || err);
+            this._log(
+              'error',
+              `Write attempt ${attempt} failed for ${shardPath}:`,
+              err.message || err
+            );
 
-            await new Promise((res) => setTimeout(res, this.#options.WRITE_RETRY_BASE_MS * Math.pow(2, attempt)));
+            await new Promise((res) =>
+              setTimeout(
+                res,
+                this.#options.WRITE_RETRY_BASE_MS * Math.pow(2, attempt)
+              )
+            );
           }
         }
         throw new Error(
-          `Gagal menulis mutasi ke shard ${shardPath} setelah ${this.#options.WRITE_RETRY} kali percobaan.`,
+          `Gagal menulis mutasi ke shard ${shardPath} setelah ${this.#options.WRITE_RETRY} kali percobaan.`
         );
       };
 
@@ -244,7 +269,7 @@ export class HyperShardDBManager extends DatabaseManager {
         this.#predictAndEntangle({
           jid,
           ...entry.data,
-        }),
+        })
       );
       return entry.data;
     } else {
@@ -263,7 +288,10 @@ export class HyperShardDBManager extends DatabaseManager {
       if (index && index.has(jid)) {
         const idx = index.get(jid);
         if (idx && idx.line) {
-          if (idx.line.type === 'DELETE' || (idx.line.data && idx.line.data.isDeleted)) {
+          if (
+            idx.line.type === 'DELETE' ||
+            (idx.line.data && idx.line.data.isDeleted)
+          ) {
             return null;
           }
 
@@ -272,7 +300,7 @@ export class HyperShardDBManager extends DatabaseManager {
             this.#predictAndEntangle({
               jid,
               ...idx.line.data,
-            }),
+            })
           );
           return idx.line.data;
         }
@@ -295,7 +323,10 @@ export class HyperShardDBManager extends DatabaseManager {
             });
             this.#shardIndices.set(shardKey, idx);
 
-            if (mutation.type === 'DELETE' || (mutation.data && mutation.data.isDeleted)) {
+            if (
+              mutation.type === 'DELETE' ||
+              (mutation.data && mutation.data.isDeleted)
+            ) {
               return null;
             }
             this.#cacheTouch(jid, mutation.data);
@@ -303,12 +334,16 @@ export class HyperShardDBManager extends DatabaseManager {
               this.#predictAndEntangle({
                 jid,
                 ...mutation.data,
-              }),
+              })
             );
             return mutation.data;
           }
         } catch (parseErr) {
-          this._log('warn', `Gagal parse baris saat mencari ${jid} di ${shardKey}:`, parseErr.message);
+          this._log(
+            'warn',
+            `Gagal parse baris saat mencari ${jid} di ${shardKey}:`,
+            parseErr.message
+          );
         }
       }
 
@@ -320,10 +355,18 @@ export class HyperShardDBManager extends DatabaseManager {
   }
 
   async registerUser(userData) {
-    if (!userData || !userData.jid) throw new Error('Data pengguna harus memiliki JID.');
+    if (!userData || !userData.jid)
+      throw new Error('Data pengguna harus memiliki JID.');
 
-    if (userData.lastSeen && userData.registeredAt && new Date(userData.lastSeen) < new Date(userData.registeredAt)) {
-      this._log('warn', `Anomali data: lastSeen sebelum registeredAt untuk ${userData.jid}. Koreksi otomatis.`);
+    if (
+      userData.lastSeen &&
+      userData.registeredAt &&
+      new Date(userData.lastSeen) < new Date(userData.registeredAt)
+    ) {
+      this._log(
+        'warn',
+        `Anomali data: lastSeen sebelum registeredAt untuk ${userData.jid}. Koreksi otomatis.`
+      );
       userData.lastSeen = userData.registeredAt;
     }
 
@@ -351,7 +394,8 @@ export class HyperShardDBManager extends DatabaseManager {
 
   async updateUser(jid, patchData) {
     if (!jid) throw new Error('JID diperlukan untuk updateUser.');
-    if (!patchData || typeof patchData !== 'object') throw new Error('patchData harus objek.');
+    if (!patchData || typeof patchData !== 'object')
+      throw new Error('patchData harus objek.');
 
     const mutation = {
       type: 'UPDATE',
@@ -428,10 +472,18 @@ export class HyperShardDBManager extends DatabaseManager {
 
       try {
         const indexPath = this._indexPathFor(shardKey);
-        await fs.writeFile(indexPath, JSON.stringify(Array.from(idx.entries()), null, 2), 'utf8');
+        await fs.writeFile(
+          indexPath,
+          JSON.stringify(Array.from(idx.entries()), null, 2),
+          'utf8'
+        );
       } catch {}
     } catch (err) {
-      this._log('warn', `Gagal membangun index untuk shard ${shardKey}:`, err.message || err);
+      this._log(
+        'warn',
+        `Gagal membangun index untuk shard ${shardKey}:`,
+        err.message || err
+      );
       this.#shardIndices.set(shardKey, new Map());
     }
   }
@@ -472,10 +524,14 @@ export class HyperShardDBManager extends DatabaseManager {
       this.#shardIndices.set(shardKey, idx);
 
       this.#metrics.compactions += 1;
-      this._log('info', `Shard ${shardKey} dikompaksi (size ${stat.size} -> ${outLines.join('\n').length}).`);
+      this._log(
+        'info',
+        `Shard ${shardKey} dikompaksi (size ${stat.size} -> ${outLines.join('\n').length}).`
+      );
       return true;
     } catch (err) {
-      if (err.code !== 'ENOENT') this._log('error', `Gagal mengompaksi shard ${shardKey}:`, err);
+      if (err.code !== 'ENOENT')
+        this._log('error', `Gagal mengompaksi shard ${shardKey}:`, err);
       return false;
     }
   }
@@ -486,7 +542,9 @@ export class HyperShardDBManager extends DatabaseManager {
       if (!this.#running) return;
       try {
         const entries = await fs.readdir(this.#shardDirectory).catch(() => []);
-        const shardFiles = entries ? entries.filter((f) => f.endsWith('.jsonl')) : [];
+        const shardFiles = entries
+          ? entries.filter((f) => f.endsWith('.jsonl'))
+          : [];
         for (const file of shardFiles) {
           const shardKey = file;
 
@@ -506,7 +564,9 @@ export class HyperShardDBManager extends DatabaseManager {
       if (!user || !user.jid) return;
 
       const jidPrefix = user.jid.split('@')[0].substring(0, 3);
-      const keys = Array.from(this.#quantumCache.keys()).filter((k) => k.startsWith(jidPrefix));
+      const keys = Array.from(this.#quantumCache.keys()).filter((k) =>
+        k.startsWith(jidPrefix)
+      );
       for (const k of keys.slice(0, 3)) {
         const e = this.#quantumCache.get(k);
         if (e) {

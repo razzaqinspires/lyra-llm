@@ -16,13 +16,17 @@ export default {
   },
 
   async execute(sock, smsg, { collection }) {
-    const owners = Array.isArray(collection.owner) ? collection.owner : [collection.owner];
+    const owners = Array.isArray(collection.owner)
+      ? collection.owner
+      : [collection.owner];
 
     if (!owners || owners.length === 0) {
       return smsg.reply('Maaf, kontak owner belum dikonfigurasi.');
     }
 
-    await smsg.reply(`Berikut adalah kontak developer/owner dari Lyra AI. Silakan simpan...`);
+    await smsg.reply(
+      `Berikut adalah kontak developer/owner dari Lyra AI. Silakan simpan...`
+    );
 
     const vcards = owners.map((ownerNumber, index) => {
       const sanitizedNumber = ownerNumber.replace(/[^0-9]/g, '');

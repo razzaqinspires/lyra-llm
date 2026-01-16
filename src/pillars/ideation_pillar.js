@@ -15,11 +15,22 @@ async function addMessageToBatchAndTrigger(smsg) {
   }
 
   const analysis = await semanticAnalyzer.analyze(smsg.text);
-  const valuableIntents = ['Usulan_Ide', 'Laporan_Masalah', 'Pertanyaan_Teknis', 'Feedback_Kritis'];
+  const valuableIntents = [
+    'Usulan_Ide',
+    'Laporan_Masalah',
+    'Pertanyaan_Teknis',
+    'Feedback_Kritis',
+  ];
   let isPotentiallyValuable = valuableIntents.includes(analysis.intent);
 
-  if (!isPotentiallyValuable && smsg.quoted && importantMessageThreads.has(smsg.quoted.id)) {
-    console.log(`[IdeationPillar] Pesan ini adalah balasan kontekstual, ikut ditambahkan.`);
+  if (
+    !isPotentiallyValuable &&
+    smsg.quoted &&
+    importantMessageThreads.has(smsg.quoted.id)
+  ) {
+    console.log(
+      `[IdeationPillar] Pesan ini adalah balasan kontekstual, ikut ditambahkan.`
+    );
     isPotentiallyValuable = true;
   }
 
@@ -29,12 +40,14 @@ async function addMessageToBatchAndTrigger(smsg) {
 
     importantMessageThreads.add(smsg.key.id);
     console.log(
-      `[IdeationPillar] Pesan bernilai (Niat: ${analysis.intent}) ditambahkan. Batch: ${messageBatch.length}/${BATCH_SIZE_THRESHOLD}`,
+      `[IdeationPillar] Pesan bernilai (Niat: ${analysis.intent}) ditambahkan. Batch: ${messageBatch.length}/${BATCH_SIZE_THRESHOLD}`
     );
   }
 
   if (messageBatch.length >= BATCH_SIZE_THRESHOLD) {
-    console.log('[IdeationPillar] Ukuran batch tercapai! Menambahkan job analisis cerdas...');
+    console.log(
+      '[IdeationPillar] Ukuran batch tercapai! Menambahkan job analisis cerdas...'
+    );
     addJob('process_ideation_batch', {
       messages: [...messageBatch],
     });
@@ -54,14 +67,18 @@ async function analyzeBatchForIdeas(messages) {
     const result = JSON.parse(cleanedResponse);
 
     if (result && result.feature_idea && result.feature_name) {
-      console.log(`[IdeationPillar] 💡 Ide baru ditemukan dari batch: '${result.feature_name}'!`);
+      console.log(
+        `[IdeationPillar] 💡 Ide baru ditemukan dari batch: '${result.feature_name}'!`
+      );
 
       addJob('generate_new_feature', {
         featureRequest: result.feature_idea,
         featureName: result.feature_name,
       });
     } else {
-      console.log('[IdeationPillar] Tidak ada ide fitur baru yang ditemukan dari batch ini.');
+      console.log(
+        '[IdeationPillar] Tidak ada ide fitur baru yang ditemukan dari batch ini.'
+      );
     }
   } catch (e) {
     console.error('[IdeationPillar] Gagal menganalisis batch:', e.message);

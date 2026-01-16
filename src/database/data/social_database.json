@@ -1,1497 +1,1038 @@
 {
-  "205230851489930@lid": {
-    "xp": 110,
-    "familiarity": "Kenalan Baru",
+  "120148069470311@lid": {
+    "xp": 1620,
+    "familiarity": "Sahabat",
     "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
+      "name": null
     },
-    "messageCount": 8,
-    "firstContact": "2025-09-30T13:04:37.111Z",
+    "messageCount": 124,
+    "firstContact": "2025-10-24T03:55:57.508Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
     },
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "210638701887712@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-09-30T13:14:10.636Z"
-  },
-  "165223700934876@lid": {
-    "xp": 30,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-09-30T13:22:59.962Z",
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    },
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    }
-  },
-  "95499084365850@lid": {
-    "xp": 57,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
-    },
-    "messageCount": 9,
-    "firstContact": "2025-09-30T15:50:45.772Z",
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    },
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    }
-  },
-  "176180045029481@lid": {
-    "xp": 76,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": null,
-      "city": "Royalin",
-      "birthDate": "lebih dari 6 bulan",
-      "gender": "Perempuan"
-    },
-    "messageCount": 10,
-    "firstContact": "2025-09-30T16:05:37.856Z"
-  },
-  "162221468459228@lid": {
-    "xp": 72,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": "bapak/ortu",
-      "city": null,
-      "birthDate": null
-    },
-    "messageCount": 12,
-    "firstContact": "2025-09-30T16:05:49.476Z"
-  },
-  "26199837401292@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-09-30T22:02:07.126Z"
-  },
-  "145350904037603@lid": {
-    "xp": 217,
+  "120363214889412699@newsletter": {
+    "xp": 450,
     "familiarity": "Teman",
     "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
+      "name": null
     },
-    "messageCount": 18,
-    "firstContact": "2025-09-30T22:08:32.401Z",
+    "messageCount": 30,
+    "firstContact": "2025-10-24T03:55:59.866Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
     },
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "": {
-    "xp": 45,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "city": null,
-      "birthDate": null
-    },
-    "messageCount": 5,
-    "firstContact": "2025-09-30T22:26:48.650Z",
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    },
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    }
-  },
-  "6288804074510@s.whatsapp.net": {
-    "xp": 1129,
+  "6283193905842@s.whatsapp.net": {
+    "xp": 10690,
     "familiarity": "Pencipta",
     "knownFacts": {
-      "name": "Arifi Razzaq",
-      "salam": "Assalamualaikum",
-      "sambutan": "boleh kenalan ?",
-      "interaction_style": ".menu",
-      "kebiasaan_download": ".em u",
-      "preferensi_aplikasi_download": "ytmp3 dan ytmp4, openai, google-search-api, devtools",
-      "saling_tangan": "tidak ada, lakukan segera",
-      "kebiasaan_request": ".eval, .backup, .km, .openai, .menu, .sandbox, .devtools, .dbpurge",
-      "golang_secret_keys": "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, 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, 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, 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, AIzaSyDQjfqMuDn0OccBmPQoyjUoXaNEyNIdrlQ, AIzaSyDqBTcs4LbFh-3tSLoW69zoQ2TSfzphZVc, AIzaSyDQjfqMuDn0OccBmPQoyjUoXaNEyNIdrlQ",
-      "openai_api_keys": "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, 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, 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, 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",
-      "gemini_api_keys": "AIzaSyDQjfqMuDn0OccBmPQoyjUoXaNEyNIdrlQ, AIzaSyDqBTcs4LbFh-3tSLoW69zoQ2TSfzphZVc, AIzaSyDQjfqMuDn0OccBmPQoyjUoXaNEyNIdrlQ",
-      "interaction_style_list_request": ".menu, .km, .openai",
-      "kebiasaan_list_request": ".km, .openai",
-      "golang_secret_key": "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",
-      "username_ig": "razzaqinspires",
-      "login_status_ig": "terbatal",
-      "kebiasaan_backup": "send https://lyra-backup-full-2025-10-01T10-25-06-476Z-cffea8.zip",
-      "pekerjaan": "update feature berita",
-      "kebiasaan_del_plugin": ".censor delete plugin kerja_sampingan",
-      "kebiasaan_interaction_style_list_request": ".dirimh, .menu, .km, .openai",
-      "profile": ".profile",
-      "cacatan": ".catatan",
-      "pekerjaan_sampingan": ".censor delete plugin kerja_sampingan"
+      "name": "Profesor"
     },
-    "messageCount": 267,
-    "firstContact": "2025-09-30T23:08:41.091Z",
-    "profile": {
-      "isSetup": true,
-      "fullName": "Arifi Razzaq",
-      "dob": "2001-11-13",
-      "zodiac": "Scorpio",
-      "race": "Vampire",
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    },
+    "messageCount": 160,
+    "firstContact": "2025-10-24T03:57:29.923Z",
     "premium": {
       "status": true,
       "expires": null,
       "tier": "ULTIMATE"
-    }
-  },
-  "158154033725504@lid": {
-    "xp": 112,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": "sahabat",
-      "makanan_favorit": "nasi goreng",
-      "makanan_saja_masak": "nasi goreng",
-      "emosi_terungkap": "cinta kasih sayang"
-    },
-    "messageCount": 8,
-    "firstContact": "2025-10-01T00:40:27.825Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "186810139431081@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
+  "60541875810332@lid": {
+    "xp": 420,
+    "familiarity": "Teman",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T02:16:25.338Z",
+    "messageCount": 28,
+    "firstContact": "2025-10-24T03:57:55.778Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "192986184962211@lid": {
+  "94223244202174@lid": {
+    "xp": 266,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 28,
+    "firstContact": "2025-10-24T03:59:58.131Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "59206778490968@lid": {
+    "xp": 430,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 82,
+    "firstContact": "2025-10-24T03:59:59.057Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "195975616426083@lid": {
+    "xp": 766,
+    "familiarity": "Sahabat",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 122,
+    "firstContact": "2025-10-24T04:03:16.746Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363201811591895@newsletter": {
     "xp": 90,
     "familiarity": "Kenalan Baru",
     "knownFacts": {
-      "name": null,
-      "contact_number": "085824728433",
-      "pekerjaan": null
+      "name": null
     },
     "messageCount": 6,
-    "firstContact": "2025-10-01T02:17:44.017Z",
+    "firstContact": "2025-10-24T04:15:43.044Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
-      }
-    }
-  },
-  "51441494429925@lid": {
-    "xp": 45,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "hobi": "Membeli sepatu",
-      "product_interested": "Misuta Premium Ray By Misuta Sepatu"
-    },
-    "messageCount": 3,
-    "firstContact": "2025-10-01T03:50:31.118Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "215672437084322@lid": {
-    "xp": 45,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": "Claire Rodriguez dan Peter Church",
-      "Claire Rodriguez": {
-        "diaspora": "Mungkin memiliki citra diri yang kuat dan mampu mengembangkan dirinya sendiri"
-      }
-    },
-    "messageCount": 3,
-    "firstContact": "2025-10-01T04:11:57.407Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "85143901470970@lid": {
-    "xp": 131,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": "aku",
-      "lokasi": "Jawa",
-      "jenis_kelamin": "perempuan",
-      "sifat": "gabut"
-    },
-    "messageCount": 19,
-    "firstContact": "2025-10-01T05:14:24.431Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "247171676909599@lid": {
-    "xp": 50,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": "Saya",
-      "lokasi": [
-        "Palangkaraya",
-        "Bondowoso",
-        "Sampit",
-        "Banjar masin",
-        "Surabaya",
-        "Tuban",
-        "Malang",
-        "Magetan",
-        "Jember",
-        "Blitar",
-        "Banyuwangi",
-        "Magelang",
-        "Surakarta",
-        "Bekasi",
-        "Pasuruan",
-        "Pemalang",
-        "Ponorogo",
-        "Purwodadi",
-        "Situbondo",
-        "Wonogiri",
-        "Klaten",
-        "Samarinda",
-        "Kudus",
-        "Cerebon",
-        "Indramayu",
-        "Balikpapan",
-        "Banten",
-        "Pangkalan Bun",
-        "Semarang",
-        "Pati",
-        "Ungaran",
-        "Jogjakarta",
-        "Temanggung",
-        "Pekalongan",
-        "Purwokerto",
-        "Tegal",
-        "Karawang",
-        "Bandung",
-        "Cianjur",
-        "Pontianak",
-        "Jakarta",
-        "Sukabumi",
-        "Palembang",
-        "Jambi",
-        "Pekanbaru",
-        "Padang",
-        "Bangkalan",
-        "Pamekasan",
-        "Medan",
-        "Palu",
-        "Banda Aceh",
-        "Batam",
-        "Bengkulu",
-        "Makassar",
-        "Bandar Lampung",
-        "Baubau",
-        "Mataram",
-        "Kendari",
-        "Bula,Sbt,Maluku"
-      ]
-    },
-    "messageCount": 4,
-    "firstContact": "2025-10-01T05:14:25.582Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "39599665619166@lid": {
-    "xp": 18,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "nickname": "kbry",
-      "hobi": "Berkegiatan masyarakat/tahun baru",
-      "pekerjaan": "Memungkinkan waktu liburan"
-    },
-    "messageCount": 3,
-    "firstContact": "2025-10-01T05:14:50.665Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "70004326318246@lid": {
-    "xp": 10,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-01T05:18:17.841Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "51626060599425@lid": {
-    "xp": 23,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-01T05:18:44.319Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "225288868900898@lid": {
-    "xp": 8,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T05:19:15.282Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "78864877375743@lid": {
-    "xp": 150,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": "Admin",
-      "pekerjaan": "penjual bisnis online",
-      "nomor_telepon": "085716763026",
-      "profesi_bisnis": "kerja sampingan",
-      "tipe_bisnis": "kerja sampingan",
-      "keuntungan_bisnis": {
-        "1 hari": "200rbu",
-        "2 hari": "300rbu",
-        "3 hari": "500rbu"
       },
-      "kota": null,
-      "tanggal_lahir": null,
-      "hobi": null,
-      "no_hp": "085716763026"
+      "shareWorkout": false
     },
-    "messageCount": 10,
-    "firstContact": "2025-10-01T06:39:24.203Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "33428368052288@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "pekerjaan": "pekerja part-time/jam",
-      "gaji": "250 Rb per hari",
-      "nomor_telepon": "+6287710308106"
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T07:24:25.033Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "73371563864108@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T07:37:43.972Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "120148069470311@lid": {
-    "xp": 285,
+  "120363232352697692@newsletter": {
+    "xp": 210,
     "familiarity": "Teman",
     "knownFacts": {
-      "name": null,
-      "pekerjaan": "pegawai dan pekerjaan sampingan",
-      "kontak": "whatsapp_business"
+      "name": null
     },
-    "messageCount": 53,
-    "firstContact": "2025-10-01T07:59:56.862Z",
+    "messageCount": 14,
+    "firstContact": "2025-10-24T04:15:59.343Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "125284833562735@lid": {
-    "xp": 15,
+  "51252331282677@lid": {
+    "xp": 48,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T08:33:48.128Z",
+    "messageCount": 6,
+    "firstContact": "2025-10-24T04:16:38.778Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "78830551199832@lid": {
-    "xp": 159,
+  "194567001354486@lid": {
+    "xp": 318,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 40,
+    "firstContact": "2025-10-24T04:16:39.121Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363273915366049@newsletter": {
+    "xp": 300,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 20,
+    "firstContact": "2025-10-24T04:17:32.174Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "203989790503123@lid": {
+    "xp": 140,
     "familiarity": "Kenalan Baru",
     "knownFacts": {
-      "name": "Muhammad Ammar Muhammad Badrul",
-      "age": 7
+      "name": null
     },
     "messageCount": 12,
-    "firstContact": "2025-10-01T09:16:05.082Z",
+    "firstContact": "2025-10-24T04:31:02.069Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "135541181947916@lid": {
-    "xp": 105,
+  "120363182425859489@newsletter": {
+    "xp": 80,
     "familiarity": "Kenalan Baru",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 7,
-    "firstContact": "2025-10-01T09:26:48.924Z",
+    "messageCount": 16,
+    "firstContact": "2025-10-24T04:46:12.841Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "43414116663452@lid": {
-    "xp": 5,
-    "familiarity": "Orang Asing",
+  "120363296417622772@newsletter": {
+    "xp": 110,
+    "familiarity": "Kenalan Baru",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T09:49:08.463Z",
+    "messageCount": 10,
+    "firstContact": "2025-10-24T04:46:56.182Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "41477153505507@lid": {
-    "xp": 5,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T09:50:29.911Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "222149080051716@lid": {
-    "xp": 10,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": "izikel"
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-01T11:17:34.725Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "923441058370@s.whatsapp.net": {
-    "xp": 35,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 3,
-    "firstContact": "2025-10-01T11:32:17.975Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "6285747103996@s.whatsapp.net": {
-    "xp": 41,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": "Nm"
-    },
-    "messageCount": 7,
-    "firstContact": "2025-10-01T11:42:08.691Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "73380002844725@lid": {
-    "xp": 8,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": "busedd"
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T11:52:47.167Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "57656228221117@lid": {
-    "xp": 5,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:53:36.281Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "46248543416481@lid": {
-    "xp": 5,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:53:37.370Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "138788227567836@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:53:40.953Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "91444735938605@lid": {
-    "xp": 5,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:53:46.946Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "3732930576427@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:53:49.464Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "262066589978801@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:54:00.473Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "207413215010926@lid": {
-    "xp": 15,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 3,
-    "firstContact": "2025-10-01T22:54:02.364Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "212729965109279@lid": {
-    "xp": 5,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 1,
-    "firstContact": "2025-10-01T22:54:05.145Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "131632174469174@lid": {
-    "xp": 30,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T00:43:08.988Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "42967456846059@lid": {
-    "xp": 234,
+  "204711579893904@lid": {
+    "xp": 300,
     "familiarity": "Teman",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 24,
-    "firstContact": "2025-10-02T01:38:44.955Z",
+    "messageCount": 38,
+    "firstContact": "2025-10-24T07:59:47.414Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "163346833780927@lid": {
+  "221234403008712@lid": {
     "xp": 32,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
     },
     "messageCount": 4,
-    "firstContact": "2025-10-02T01:43:02.695Z",
+    "firstContact": "2025-10-24T08:03:07.040Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "184211734544588@lid": {
-    "xp": 64,
+  "120363295378459675@newsletter": {
+    "xp": 180,
     "familiarity": "Kenalan Baru",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 8,
-    "firstContact": "2025-10-02T01:44:53.317Z",
+    "messageCount": 12,
+    "firstContact": "2025-10-24T08:11:10.521Z",
     "premium": {
       "status": false,
       "expires": null,
       "tier": null
     },
     "profile": {
+      "isRegistered": false,
       "isSetup": false,
       "fullName": null,
       "dob": null,
       "zodiac": null,
       "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
       "character": {
         "avatar": null,
         "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
       }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
     }
   },
-  "184623598407930@lid": {
-    "xp": 140,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 22,
-    "firstContact": "2025-10-02T01:54:23.005Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "156157175963744@lid": {
-    "xp": 16,
+  "1778116497573@lid": {
+    "xp": 50,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T01:55:49.066Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "159321996431384@lid": {
-    "xp": 30,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "kota": null,
-      "tanggal lahir": null,
-      "hobi": null,
-      "pekerjaan": "Founder",
-      "jabatan": "Founder/Nuclear Engineer/Industrial Safety & Security Lecturer/ *Kyokushin Karate Instructor; IKOK Reg. No. 74.336 (1989)*",
-      "lembaga": "KOMTRASS"
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T02:25:21.240Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "157784817574051@lid": {
-    "xp": 16,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T02:28:08.653Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "@s.whatsapp.net": {
-    "xp": 0,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 0,
-    "firstContact": "2025-10-02T02:40:19.626Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "180312021663987@lid": {
-    "xp": 30,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null,
-      "contact_number": "0895-3261-35609"
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T03:04:14.265Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "156281579040905@lid": {
-    "xp": 60,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 4,
-    "firstContact": "2025-10-02T03:07:38.289Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "109402161942684@lid": {
-    "xp": 46,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 4,
-    "firstContact": "2025-10-02T03:08:28.626Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "84718364135565@lid": {
-    "xp": 60,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 4,
-    "firstContact": "2025-10-02T04:04:09.301Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "142692369580241@lid": {
-    "xp": 90,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": "akau",
-      "job_offer": "kerja per hari",
-      "job_offer_value": "150k",
-      "job_offer_weekly": "500k",
-      "communication_platform": "wa bisnis",
-      "phone_number": "085824755889"
     },
     "messageCount": 6,
-    "firstContact": "2025-10-02T04:05:54.162Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "character": {
-        "avatar": null,
-        "cover": null
-      }
-    }
-  },
-  "210441133404179@lid": {
-    "xp": 10,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T05:37:31.470Z",
+    "firstContact": "2025-10-24T08:17:56.554Z",
     "premium": {
       "status": false,
       "expires": null,
@@ -1541,129 +1082,14 @@
       "weeklyPlan": null
     }
   },
-  "8341380137067@lid": {
-    "xp": 192,
-    "familiarity": "Kenalan Baru",
-    "knownFacts": {
-      "name": null
-    },
-    "messageCount": 28,
-    "firstContact": "2025-10-02T06:03:09.844Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isRegistered": false,
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "class": "Novice",
-      "gender": null,
-      "level": 1,
-      "xp_game": 0,
-      "next_level_xp": 100,
-      "character": {
-        "avatar": null,
-        "cover": null
-      },
-      "shareWorkout": false
-    },
-    "game": {
-      "stats": {
-        "str": 5,
-        "dex": 5,
-        "int": 5,
-        "vit": 10
-      },
-      "hp": 100,
-      "max_hp": 100,
-      "mp": 50,
-      "max_mp": 50,
-      "location": "Avanthale_Town_Square",
-      "inventory": [],
-      "equipment": {
-        "weapon": null,
-        "armor": null
-      }
-    },
-    "learning": {},
-    "workout": {
-      "currentSession": null,
-      "history": [],
-      "personalBests": {},
-      "weeklyPlan": null
-    }
-  },
-  "923427093934@s.whatsapp.net": {
-    "xp": 10,
-    "familiarity": "Orang Asing",
-    "knownFacts": {
-      "name": "Majid",
-      "negara": "Pakistan"
-    },
-    "messageCount": 2,
-    "firstContact": "2025-10-02T06:12:56.067Z",
-    "premium": {
-      "status": false,
-      "expires": null,
-      "tier": null
-    },
-    "profile": {
-      "isRegistered": false,
-      "isSetup": false,
-      "fullName": null,
-      "dob": null,
-      "zodiac": null,
-      "race": null,
-      "class": "Novice",
-      "gender": null,
-      "level": 1,
-      "xp_game": 0,
-      "next_level_xp": 100,
-      "character": {
-        "avatar": null,
-        "cover": null
-      },
-      "shareWorkout": false
-    },
-    "game": {
-      "stats": {
-        "str": 5,
-        "dex": 5,
-        "int": 5,
-        "vit": 10
-      },
-      "hp": 100,
-      "max_hp": 100,
-      "mp": 50,
-      "max_mp": 50,
-      "location": "Avanthale_Town_Square",
-      "inventory": [],
-      "equipment": {
-        "weapon": null,
-        "armor": null
-      }
-    },
-    "learning": {},
-    "workout": {
-      "currentSession": null,
-      "history": [],
-      "personalBests": {},
-      "weeklyPlan": null
-    }
-  },
-  "278138374373571@lid": {
+  "120363211228904991@newsletter": {
     "xp": 150,
     "familiarity": "Kenalan Baru",
     "knownFacts": {
       "name": null
     },
-    "messageCount": 20,
-    "firstContact": "2025-10-02T06:32:40.830Z",
+    "messageCount": 10,
+    "firstContact": "2025-10-24T09:00:15.055Z",
     "premium": {
       "status": false,
       "expires": null,
@@ -1713,14 +1139,527 @@
       "weeklyPlan": null
     }
   },
-  "1473593266373@lid": {
-    "xp": 112,
+  "120363191510735673@newsletter": {
+    "xp": 120,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 8,
+    "firstContact": "2025-10-24T09:10:54.689Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363309768020057@newsletter": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-24T09:57:36.465Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "219357485527134@lid": {
+    "xp": 118,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 12,
+    "firstContact": "2025-10-24T10:06:31.925Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363183744742391@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-24T10:15:55.497Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363319751555290@newsletter": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-24T10:22:52.734Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "153996404777158@lid": {
+    "xp": 16,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-24T10:39:36.080Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "176592043172074@lid": {
+    "xp": 330,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 26,
+    "firstContact": "2025-10-24T10:44:54.092Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363201578833697@newsletter": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-24T11:03:39.210Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "14685197881581@lid": {
+    "xp": 850,
+    "familiarity": "Sahabat",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 104,
+    "firstContact": "2025-10-24T11:17:17.325Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "39939571974391@lid": {
+    "xp": 140,
     "familiarity": "Kenalan Baru",
     "knownFacts": {
       "name": null
     },
     "messageCount": 14,
-    "firstContact": "2025-10-02T06:33:03.697Z",
+    "firstContact": "2025-10-24T11:39:01.816Z",
     "premium": {
       "status": false,
       "expires": null,
@@ -1770,14 +1709,755 @@
       "weeklyPlan": null
     }
   },
-  "138972894355674@lid": {
+  "194390639284416@lid": {
+    "xp": 628,
+    "familiarity": "Sahabat",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 72,
+    "firstContact": "2025-10-24T11:39:24.738Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "49014854697201@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-24T12:13:24.510Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "264519116951665@lid": {
+    "xp": 26,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-24T14:11:11.496Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "94528455360732@lid": {
+    "xp": 144,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 16,
+    "firstContact": "2025-10-24T14:20:40.464Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "211265599332384@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-24T14:20:42.137Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "13546897326159@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-24T14:27:37.340Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "11485380128945@lid": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-24T14:28:08.333Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "269965085155549@lid": {
+    "xp": 260,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 32,
+    "firstContact": "2025-10-24T14:33:50.707Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363186904952532@newsletter": {
+    "xp": 90,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-24T14:42:02.044Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "110286807822338@lid": {
+    "xp": 16,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T07:45:34.351Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "79654698365006@lid": {
+    "xp": 630,
+    "familiarity": "Sahabat",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 70,
+    "firstContact": "2025-10-30T07:45:34.960Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "267375169556671@lid": {
+    "xp": 48,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T07:46:13.311Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "36584648876280@lid": {
+    "xp": 684,
+    "familiarity": "Sahabat",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 98,
+    "firstContact": "2025-10-30T07:46:41.342Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "179203853037790@lid": {
     "xp": 10,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
     },
     "messageCount": 2,
-    "firstContact": "2025-10-02T07:47:44.837Z",
+    "firstContact": "2025-10-30T07:47:06.836Z",
     "premium": {
       "status": false,
       "expires": null,
@@ -1827,14 +2507,1553 @@
       "weeklyPlan": null
     }
   },
-  "277897889714194@lid": {
+  "122806587113477@lid": {
+    "xp": 390,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 60,
+    "firstContact": "2025-10-30T07:47:16.592Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "203521353863381@lid": {
+    "xp": 40,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T07:47:18.970Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "236288129118422@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T07:47:30.595Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "225237245374541@lid": {
+    "xp": 40,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T07:47:32.200Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "160116900945931@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T07:47:34.459Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "126873401049108@lid": {
+    "xp": 120,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 18,
+    "firstContact": "2025-10-30T07:47:41.667Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "78800385777898@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T07:47:43.291Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "46635023376445@lid": {
+    "xp": 66,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 12,
+    "firstContact": "2025-10-30T07:47:43.698Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "165073326719214@lid": {
+    "xp": 88,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 10,
+    "firstContact": "2025-10-30T07:47:43.814Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "142034836922480@lid": {
+    "xp": 36,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T07:47:45.411Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "219666538565796@lid": {
+    "xp": 140,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 10,
+    "firstContact": "2025-10-30T07:47:53.559Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "85405508567135@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T07:47:55.594Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "195013074002047@lid": {
+    "xp": 40,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T07:48:03.569Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "255263445647410@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T07:48:22.132Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "171566914654425@lid": {
+    "xp": 184,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 26,
+    "firstContact": "2025-10-30T07:48:33.825Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "200554152202393@lid": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:00:06.949Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "147352425910517@lid": {
+    "xp": 68,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T08:00:28.102Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "78229222240471@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:00:57.678Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "58587732807930@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:01:16.753Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "232130734981269@lid": {
+    "xp": 150,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 10,
+    "firstContact": "2025-10-30T08:01:57.796Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "150466042319083@lid": {
+    "xp": 50,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T08:01:59.764Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "9200289726601@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:02:03.273Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "68161785331856@lid": {
+    "xp": 90,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T08:02:06.264Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "80835663380509@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:02:12.425Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "139883125420282@lid": {
+    "xp": 90,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T08:02:15.459Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363192821561404@newsletter": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:02:17.722Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "162225864085734@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:02:19.656Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "21857239588874@lid": {
     "xp": 20,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
     },
     "messageCount": 4,
-    "firstContact": "2025-10-02T09:42:16.934Z",
+    "firstContact": "2025-10-30T08:02:23.794Z",
     "premium": {
       "status": false,
       "expires": null,
@@ -1884,14 +4103,71 @@
       "weeklyPlan": null
     }
   },
-  "70803156688935@lid": {
+  "85839333867755@lid": {
+    "xp": 40,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:02:24.134Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "93871375663182@lid": {
     "xp": 10,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
     },
     "messageCount": 2,
-    "firstContact": "2025-10-02T09:48:22.671Z",
+    "firstContact": "2025-10-30T08:02:26.696Z",
     "premium": {
       "status": false,
       "expires": null,
@@ -1941,14 +4217,1952 @@
       "weeklyPlan": null
     }
   },
-  "116188143186168@lid": {
+  "270729606086870@lid": {
+    "xp": 348,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 50,
+    "firstContact": "2025-10-30T08:02:59.407Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "188124516872440@lid": {
+    "xp": 32,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:03:08.834Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "39909121372175@lid": {
+    "xp": 168,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 24,
+    "firstContact": "2025-10-30T08:03:33.342Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "38792765386848@lid": {
+    "xp": 90,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T08:03:43.047Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "11854428549122@lid": {
+    "xp": 64,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 8,
+    "firstContact": "2025-10-30T08:04:06.875Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "243701225898222@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:04:10.621Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "41403501535241@lid": {
+    "xp": 220,
+    "familiarity": "Teman",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 16,
+    "firstContact": "2025-10-30T08:04:12.248Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "119881714380973@lid": {
+    "xp": 26,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:04:21.270Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "228553094389805@lid": {
+    "xp": 26,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:04:29.145Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "75046030696609@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:04:43.408Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "206743300788461@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:04:45.722Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "147360931966999@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:04:52.249Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "199914202108028@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:04:54.993Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "34575124308150@lid": {
+    "xp": 108,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 14,
+    "firstContact": "2025-10-30T08:05:40.241Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "135541181947916@lid": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:05:55.518Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "2289838330026@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:05:57.038Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "215590664982640@lid": {
+    "xp": 60,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:06:34.700Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "8641625211135@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:06:43.127Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "138229865041958@lid": {
     "xp": 16,
     "familiarity": "Orang Asing",
     "knownFacts": {
       "name": null
     },
     "messageCount": 2,
-    "firstContact": "2025-10-02T10:04:47.726Z",
+    "firstContact": "2025-10-30T08:06:43.154Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "6285760207535@s.whatsapp.net": {
+    "xp": 26,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 4,
+    "firstContact": "2025-10-30T08:48:01.518Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "6283115715652@s.whatsapp.net": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 6,
+    "firstContact": "2025-10-30T08:48:37.421Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "6281330211376@s.whatsapp.net": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:48:39.304Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "17794619994364@lid": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:49:44.312Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "88141688008916@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:50:25.007Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "6283898731566@s.whatsapp.net": {
+    "xp": 80,
+    "familiarity": "Kenalan Baru",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 16,
+    "firstContact": "2025-10-30T08:52:02.615Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "6282247997921@s.whatsapp.net": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:53:48.845Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "218381991080171@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:56:57.825Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363303559783056@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:57:55.925Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "6285706674158@s.whatsapp.net": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:58:14.519Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363168915227319@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:58:49.608Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "101662110826617@lid": {
+    "xp": 10,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:59:09.214Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363209127494737@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:59:26.922Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363312795926166@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T08:59:46.026Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363206324269064@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T09:00:01.324Z",
+    "premium": {
+      "status": false,
+      "expires": null,
+      "tier": null
+    },
+    "profile": {
+      "isRegistered": false,
+      "isSetup": false,
+      "fullName": null,
+      "dob": null,
+      "zodiac": null,
+      "race": null,
+      "class": "Novice",
+      "gender": null,
+      "level": 1,
+      "xp_game": 0,
+      "next_level_xp": 100,
+      "character": {
+        "avatar": null,
+        "cover": null
+      },
+      "shareWorkout": false
+    },
+    "game": {
+      "stats": {
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 10
+      },
+      "hp": 100,
+      "max_hp": 100,
+      "mp": 50,
+      "max_mp": 50,
+      "location": "Avanthale_Town_Square",
+      "inventory": [],
+      "equipment": {
+        "weapon": null,
+        "armor": null
+      }
+    },
+    "learning": {},
+    "workout": {
+      "currentSession": null,
+      "history": [],
+      "personalBests": {},
+      "weeklyPlan": null
+    }
+  },
+  "120363251009642483@newsletter": {
+    "xp": 30,
+    "familiarity": "Orang Asing",
+    "knownFacts": {
+      "name": null
+    },
+    "messageCount": 2,
+    "firstContact": "2025-10-30T09:52:35.801Z",
     "premium": {
       "status": false,
       "expires": null,

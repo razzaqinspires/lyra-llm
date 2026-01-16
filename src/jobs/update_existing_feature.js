@@ -12,7 +12,9 @@ export default {
 
   async execute(data) {
     const { featureName, updateRequest, sock } = data;
-    Auditor.report(`Memulai proses *pembaruan* untuk fitur: \`${featureName}\`...\n\n*Permintaan:* ${updateRequest}`);
+    Auditor.report(
+      `Memulai proses *pembaruan* untuk fitur: \`${featureName}\`...\n\n*Permintaan:* ${updateRequest}`
+    );
 
     try {
       const filePath = path.resolve('src/plugins', `${featureName}.js`);
@@ -48,9 +50,12 @@ export default {
         Auditor.report(reportMsg);
       });
     } catch (e) {
-      console.error(`[JobQueue] Gagal membaca file untuk di-update: ${featureName}.js`, e);
+      console.error(
+        `[JobQueue] Gagal membaca file untuk di-update: ${featureName}.js`,
+        e
+      );
       Auditor.report(
-        `Gagal memulai proses update untuk \`${featureName}\`. File tidak ditemukan atau tidak bisa dibaca.`,
+        `Gagal memulai proses update untuk \`${featureName}\`. File tidak ditemukan atau tidak bisa dibaca.`
       );
     }
   },

@@ -38,15 +38,19 @@ export class DatabaseManager {
 
       if (signature !== expectedSignature) {
         console.warn(
-          `[DBManager] PERINGATAN: Tanda tangan HMAC tidak cocok untuk ${path.basename(this.dbPath)}. Data mungkin korup!`,
+          `[DBManager] PERINGATAN: Tanda tangan HMAC tidak cocok untuk ${path.basename(this.dbPath)}. Data mungkin korup!`
         );
       }
 
       this.data = parsedData;
-      console.log(`[DBManager] Database ${path.basename(this.dbPath)} berhasil dimuat.`);
+      console.log(
+        `[DBManager] Database ${path.basename(this.dbPath)} berhasil dimuat.`
+      );
     } catch (error) {
       if (error.code === 'ENOENT') {
-        console.log(`[DBManager] File ${path.basename(this.dbPath)} tidak ditemukan, akan dibuat baru.`);
+        console.log(
+          `[DBManager] File ${path.basename(this.dbPath)} tidak ditemukan, akan dibuat baru.`
+        );
         await this.save();
       } else {
         console.error(`[DBManager] Gagal memuat ${this.dbPath}:`, error);
@@ -79,7 +83,9 @@ export class DatabaseManager {
           await fs.unlink(tempPath).catch(() => {});
         }
       })
-      .catch((err) => console.error('[DBManager] Error dalam antrean penulisan:', err));
+      .catch((err) =>
+        console.error('[DBManager] Error dalam antrean penulisan:', err)
+      );
     return this.#writeQueue;
   }
 
@@ -88,13 +94,16 @@ export class DatabaseManager {
       const stats = await fs.stat(this.dbPath);
       if (stats.size > this.#maxSizeBytes) {
         console.log(
-          `[DBManager] Ukuran ${path.basename(this.dbPath)} (${(stats.size / 1024 / 1024).toFixed(2)} MB) melebihi batas. Memulai pengarsipan...`,
+          `[DBManager] Ukuran ${path.basename(this.dbPath)} (${(stats.size / 1024 / 1024).toFixed(2)} MB) melebihi batas. Memulai pengarsipan...`
         );
         await this._archive();
       }
     } catch (error) {
       if (error.code !== 'ENOENT') {
-        console.error('[DBManager] Gagal memeriksa ukuran file untuk arsip:', error);
+        console.error(
+          '[DBManager] Gagal memeriksa ukuran file untuk arsip:',
+          error
+        );
       }
     }
   }
@@ -124,7 +133,11 @@ export class DatabaseManager {
 
   async _searchArchives(key) {
     const archives = (await fs.readdir(this.archivePath).catch(() => []))
-      .filter((f) => f.endsWith('.tar.gz') && f.startsWith(path.basename(this.dbPath, '.json')))
+      .filter(
+        (f) =>
+          f.endsWith('.tar.gz') &&
+          f.startsWith(path.basename(this.dbPath, '.json'))
+      )
       .sort()
       .reverse();
 
@@ -159,7 +172,9 @@ export class DatabaseManager {
         });
 
         if (found) {
-          console.log(`[DBManager] Menemukan kunci '${key}' di dalam arsip ${archive}`);
+          console.log(
+            `[DBManager] Menemukan kunci '${key}' di dalam arsip ${archive}`
+          );
           return found;
         }
       } catch (e) {
@@ -204,7 +219,10 @@ export class DatabaseManager {
 
   async handleParticipantUpdate(groupId, participants, action) {
     await this.initPromise;
-    const groupData = (await this.get(groupId)) || { participants: [], left: [] };
+    const groupData = (await this.get(groupId)) || {
+      participants: [],
+      left: [],
+    };
     if (!groupData.participants) groupData.participants = [];
     if (!groupData.left) groupData.left = [];
 
@@ -223,7 +241,9 @@ export class DatabaseManager {
           if (!groupData.left.includes(jid)) {
             groupData.left.push(jid);
           }
-          groupData.participants = groupData.participants.filter((p) => p.id !== jid);
+          groupData.participants = groupData.participants.filter(
+            (p) => p.id !== jid
+          );
           break;
         case 'promote': {
           const member = groupData.participants.find((p) => p.id === jid);

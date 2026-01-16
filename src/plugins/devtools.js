@@ -16,7 +16,14 @@ import OpenAI from 'openai';
 const execAsync = util.promisify(exec);
 
 async function runShellCommand(command) {
-  const blocked = ['rm -rf', 'shutdown', 'reboot', ':(){:|:&};:', 'mkfs', 'dd if='];
+  const blocked = [
+    'rm -rf',
+    'shutdown',
+    'reboot',
+    ':(){:|:&};:',
+    'mkfs',
+    'dd if=',
+  ];
   if (blocked.some((kw) => command.includes(kw))) {
     return `❌ *Eksekusi Ditolak:*\nPerintah ini termasuk kategori berbahaya & dilarang.`;
   }
@@ -82,24 +89,36 @@ export default {
 
   async execute(sock, smsg, { collection }) {
     try {
-      const providerName = smsg.text.match(/^[./!]([a-zA-Z0-9-]+)/)[1].toLowerCase();
+      const providerName = smsg.text
+        .match(/^[./!]([a-zA-Z0-9-]+)/)[1]
+        .toLowerCase();
       const args = smsg.text.split(' ').slice(1);
       const option = args[0] || '';
       const value = args.slice(1).join(' ');
 
-      const userRole = await AccessControl.getUserRole(smsg.sender, collection, collection.owner);
+      const userRole = await AccessControl.getUserRole(
+        smsg.sender,
+        collection,
+        collection.owner
+      );
       const isOwner = AccessControl.isOwner(smsg.sender, collection.owner);
 
-      console.log(`[DevTools] Command diterima dari ${smsg.sender} | Role=${userRole} | Provider=${providerName}`);
+      console.log(
+        `[DevTools] Command diterima dari ${smsg.sender} | Role=${userRole} | Provider=${providerName}`
+      );
 
       if (option.startsWith('--') && !isOwner) {
-        return smsg.reply('🚫 Opsi developer hanya bisa digunakan oleh pemilik bot.');
+        return smsg.reply(
+          '🚫 Opsi developer hanya bisa digunakan oleh pemilik bot.'
+        );
       }
 
       switch (option) {
         case '--list_model':
         case '--list': {
-          await smsg.reply(`🔍 Mengambil daftar model dari provider: *${providerName}*...`);
+          await smsg.reply(
+            `🔍 Mengambil daftar model dari provider: *${providerName}*...`
+          );
           const models = await listModels(providerName);
           return smsg.reply(models);
         }
@@ -108,7 +127,7 @@ export default {
           return smsg.reply(
             '🔑 *Fitur ini deprecated.*\n' +
               'Gunakan modul `.keymaster` untuk manajemen kunci API.\n\n' +
-              '*Contoh:* `.km push groq gsk_...`',
+              '*Contoh:* `.km push groq gsk_...`'
           );
         }
 
@@ -116,15 +135,22 @@ export default {
           return smsg.reply('⚠️ Fitur --set model belum diimplementasikan.');
 
         case '--create':
-          return smsg.reply('⚠️ Fitur --create plugin belum diimplementasikan.');
+          return smsg.reply(
+            '⚠️ Fitur --create plugin belum diimplementasikan.'
+          );
 
         case '--exec': {
           if (!isOwner) {
-            return smsg.reply('🚫 Otoritas Anda tidak mencukupi untuk menggunakan --exec.');
+            return smsg.reply(
+              '🚫 Otoritas Anda tidak mencukupi untuk menggunakan --exec.'
+            );
           }
-          if (!value) return smsg.reply('⚠️ Sediakan perintah shell untuk dieksekusi.');
+          if (!value)
+            return smsg.reply('⚠️ Sediakan perintah shell untuk dieksekusi.');
 
-          await smsg.reply(`🖥️ Mengeksekusi shell command:\n\`\`\`bash\n$ ${value}\n\`\`\``);
+          await smsg.reply(
+            `🖥️ Mengeksekusi shell command:\n\`\`\`bash\n$ ${value}\n\`\`\``
+          );
           const output = await runShellCommand(value);
           return smsg.reply(output);
         }
@@ -140,25 +166,35 @@ export default {
               `Provider: *${providerName}*\n` +
               `Role Anda: *${userRole}*\n` +
               `Prompt: \`${prompt.slice(0, 200)}${prompt.length > 200 ? '...' : ''}\`\n\n` +
-              `⏳ Menunggu respons model...`,
+              `⏳ Menunggu respons model...`
           );
 
           try {
-            const response = await llmProvider.generateWith(providerName, prompt);
-            return smsg.reply(`✅ *Respons dari ${providerName}:*\n\n${response}`);
+            const response = await llmProvider.generateWith(
+              providerName,
+              prompt
+            );
+            return smsg.reply(
+              `✅ *Respons dari ${providerName}:*\n\n${response}`
+            );
           } catch (e) {
-            console.error(`[DevTools] Gagal menjalankan tes untuk ${providerName}:`, e);
+            console.error(
+              `[DevTools] Gagal menjalankan tes untuk ${providerName}:`,
+              e
+            );
             return smsg.reply(
               `🔴 *Gagal menjalankan tes untuk ${providerName}.*\n\n` +
                 `*Error:* ${e.message}\n\n` +
-                `💡 Tips: Coba cek koneksi, API key, atau gunakan provider lain.`,
+                `💡 Tips: Coba cek koneksi, API key, atau gunakan provider lain.`
             );
           }
         }
       }
     } catch (fatal) {
       console.error('[DevTools] Fatal error:', fatal);
-      return smsg.reply(`🚨 *Fatal Error di modul devtools:*\n\`\`\`${fatal.message}\`\`\``);
+      return smsg.reply(
+        `🚨 *Fatal Error di modul devtools:*\n\`\`\`${fatal.message}\`\`\``
+      );
     }
   },
 };

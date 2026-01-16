@@ -39,11 +39,15 @@ export default {
       case 'post':
         const igClient = sessions.get(smsg.sender);
         if (!igClient) {
-          return smsg.reply('Anda belum login. Gunakan `.ig login` terlebih dahulu.');
+          return smsg.reply(
+            'Anda belum login. Gunakan `.ig login` terlebih dahulu.'
+          );
         }
 
         if (!smsg.quoted || !smsg.quoted.message) {
-          return smsg.reply('Balas sebuah gambar atau video yang ingin diunggah.');
+          return smsg.reply(
+            'Balas sebuah gambar atau video yang ingin diunggah.'
+          );
         }
 
         const mime = smsg.quoted.mime;
@@ -70,7 +74,7 @@ export default {
           }
 
           await smsg.reply(
-            `✅ Berhasil mengunggah media ke Instagram!\nURL: https://www.instagram.com/p/${publishResult.media.code}/`,
+            `✅ Berhasil mengunggah media ke Instagram!\nURL: https://www.instagram.com/p/${publishResult.media.code}/`
           );
         } catch (e) {
           console.error('[Instagram Plugin] Gagal mengunggah:', e);
@@ -80,7 +84,7 @@ export default {
 
       default:
         return smsg.reply(
-          'Perintah Instagram tidak valid. Gunakan:\n- .ig login <user> <pass>\n- .ig post <caption (balas media)>',
+          'Perintah Instagram tidak valid. Gunakan:\n- .ig login <user> <pass>\n- .ig post <caption (balas media)>'
         );
     }
   },

@@ -4,11 +4,20 @@ import fs from 'fs/promises';
 import path from 'path';
 import { pipeline } from '@xenova/transformers';
 
-const MEMORY_FILE_PATH = path.join(process.cwd(), 'src', 'database', 'data', 'memory.json');
+const MEMORY_FILE_PATH = path.join(
+  process.cwd(),
+  'src',
+  'database',
+  'data',
+  'memory.json'
+);
 
 let memories = [];
 
-const embedder = await pipeline('feature-extraction', 'Xenova/all-MiniLM-L6-v2');
+const embedder = await pipeline(
+  'feature-extraction',
+  'Xenova/all-MiniLM-L6-v2'
+);
 
 function cosineSimilarity(vecA, vecB) {
   let dotProduct = 0;
@@ -34,10 +43,14 @@ async function loadMemories() {
   try {
     const data = await fs.readFile(MEMORY_FILE_PATH, 'utf-8');
     memories = JSON.parse(data);
-    console.log(`[MemoryPillar] Berhasil memuat ${memories.length} ingatan dari file.`);
+    console.log(
+      `[MemoryPillar] Berhasil memuat ${memories.length} ingatan dari file.`
+    );
   } catch (error) {
     if (error.code === 'ENOENT') {
-      console.log('[MemoryPillar] File memori tidak ditemukan, memulai dengan memori kosong.');
+      console.log(
+        '[MemoryPillar] File memori tidak ditemukan, memulai dengan memori kosong.'
+      );
       memories = [];
     } else {
       console.error('[MemoryPillar] Gagal memuat file memori:', error);
@@ -82,7 +95,9 @@ async function retrieve(currentText, userId, count = 3) {
     mem.similarity = cosineSimilarity(queryEmbedding, mem.embedding);
   });
 
-  const sortedMemories = userMemories.sort((a, b) => b.similarity - a.similarity);
+  const sortedMemories = userMemories.sort(
+    (a, b) => b.similarity - a.similarity
+  );
 
   return sortedMemories.slice(0, count).map((mem) => mem.text);
 }

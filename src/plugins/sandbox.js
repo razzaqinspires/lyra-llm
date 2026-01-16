@@ -6,7 +6,8 @@ export default {
   name: 'sandbox',
   aliases: ['run', 'eval_safe'],
   permission: 'owner',
-  description: 'Mengeksekusi kode JavaScript di dalam lingkungan sandbox yang aman.',
+  description:
+    'Mengeksekusi kode JavaScript di dalam lingkungan sandbox yang aman.',
 
   async execute(sock, smsg, { args }) {
     const codeToExecute = args.join(' ');
@@ -30,11 +31,16 @@ export default {
 
     try {
       const result = await vm.run(codeToExecute);
-      const output = result === undefined ? 'Eksekusi selesai tanpa output.' : JSON.stringify(result, null, 2);
+      const output =
+        result === undefined
+          ? 'Eksekusi selesai tanpa output.'
+          : JSON.stringify(result, null, 2);
 
       return smsg.reply(`*✅ Hasil Eksekusi:*\n\`\`\`\n${output}\n\`\`\``);
     } catch (error) {
-      return smsg.reply(`*❌ Eksekusi Gagal:*\n\`\`\`\n${error.message}\n\`\`\``);
+      return smsg.reply(
+        `*❌ Eksekusi Gagal:*\n\`\`\`\n${error.message}\n\`\`\``
+      );
     }
   },
 };

@@ -13,7 +13,9 @@ async function syncOrionBrain() {
     return;
   }
   if (!config.github.repoUrl || !config.github.token) {
-    console.error('[VersionControl] URL Repo atau Token GitHub belum diatur di config.');
+    console.error(
+      '[VersionControl] URL Repo atau Token GitHub belum diatur di config.'
+    );
     return;
   }
 
@@ -21,7 +23,9 @@ async function syncOrionBrain() {
 
   try {
     await execAsync('git config --global user.name "razzaqinspires"');
-    await execAsync('git config --global user.email "razzaqinspires@gmail.com"');
+    await execAsync(
+      'git config --global user.email "razzaqinspires@gmail.com"'
+    );
 
     console.log('[VersionControl] Menarik perubahan dari remote...');
     await execAsync(`git pull origin ${config.github.branch}`);
@@ -32,7 +36,9 @@ async function syncOrionBrain() {
     const { stdout: statusOutput } = await execAsync('git status --porcelain');
     if (!statusOutput) {
       console.log('[VersionControl] Tidak ada perubahan untuk disinkronkan.');
-      Auditor.report('Proses sinkronisasi selesai. Tidak ada perubahan baru yang terdeteksi.');
+      Auditor.report(
+        'Proses sinkronisasi selesai. Tidak ada perubahan baru yang terdeteksi.'
+      );
       return;
     }
 
@@ -40,15 +46,22 @@ async function syncOrionBrain() {
     console.log(`[VersionControl] Membuat commit: "${commitMessage}"`);
     await execAsync(`git commit -m "${commitMessage}"`);
 
-    console.log(`[VersionControl] Mendorong perubahan ke branch '${config.github.branch}'...`);
-    const remoteUrl = config.github.repoUrl.replace('https://', `https://${config.github.token}@`);
+    console.log(
+      `[VersionControl] Mendorong perubahan ke branch '${config.github.branch}'...`
+    );
+    const remoteUrl = config.github.repoUrl.replace(
+      'https://',
+      `https://${config.github.token}@`
+    );
     await execAsync(`git push ${remoteUrl} ${config.github.branch}`);
 
     console.log('[VersionControl] Sinkronisasi ke GitHub berhasil.');
     Auditor.report('✅ Sinkronisasi memori dan kognisi ke GitHub berhasil.');
   } catch (e) {
     console.error('[VersionControl] Gagal total saat sinkronisasi:', e);
-    Auditor.report(`❌ Gagal total saat melakukan sinkronisasi ke GitHub.\n\n*Error:* ${e.message}`);
+    Auditor.report(
+      `❌ Gagal total saat melakukan sinkronisasi ke GitHub.\n\n*Error:* ${e.message}`
+    );
   }
 }
 

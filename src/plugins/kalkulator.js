@@ -5,7 +5,7 @@ export default {
   name: 'kalkulator',
   aliases: ['calc', 'hitung'],
   description: 'Melakukan operasi matematika dasar.',
-  
+
   async execute(sock, smsg, context) {
     const { args, events } = context;
 
@@ -14,9 +14,9 @@ export default {
     if (args.length < 3) {
       return smsg.reply(
         '*Format Perintah Salah*\n\n' +
-        'Gunakan: `.kalkulator <operasi> <angka1> <angka2>`\n' +
-        'Operasi yang tersedia: `tambah`, `kurang`, `kali`, `bagi`\n\n' +
-        '*Contoh:* `.kalkulator kali 7 8`'
+          'Gunakan: `.kalkulator <operasi> <angka1> <angka2>`\n' +
+          'Operasi yang tersedia: `tambah`, `kurang`, `kali`, `bagi`\n\n' +
+          '*Contoh:* `.kalkulator kali 7 8`'
       );
     }
 
@@ -28,7 +28,9 @@ export default {
 
     // Memastikan angka yang dimasukkan valid.
     if (isNaN(operand1) || isNaN(operand2)) {
-      return smsg.reply('Argumen angka tidak valid. Pastikan Anda memasukkan angka yang benar.');
+      return smsg.reply(
+        'Argumen angka tidak valid. Pastikan Anda memasukkan angka yang benar.'
+      );
     }
 
     let result;
@@ -49,21 +51,27 @@ export default {
       case '/':
         // --- PENINGKATAN #3: Penanganan Kasus Khusus (Division by Zero) ---
         if (operand2 === 0) {
-          return smsg.reply('Kesalahan matematis: Tidak dapat melakukan pembagian dengan nol.');
+          return smsg.reply(
+            'Kesalahan matematis: Tidak dapat melakukan pembagian dengan nol.'
+          );
         }
         result = operand1 / operand2;
         break;
       default:
-        return smsg.reply('Operasi tidak valid. Gunakan: tambah (+), kurang (-), kali (*), atau bagi (/).');
+        return smsg.reply(
+          'Operasi tidak valid. Gunakan: tambah (+), kurang (-), kali (*), atau bagi (/).'
+        );
     }
 
-    await smsg.reply(`Hasil dari ${operand1} ${operation} ${operand2} adalah: *${result}*`);
-    
+    await smsg.reply(
+      `Hasil dari ${operand1} ${operation} ${operand2} adalah: *${result}*`
+    );
+
     // Memancarkan event dengan benar dari objek 'context'
     events.emit('featureUsed', {
       user: smsg.sender,
       feature: 'kalkulator',
-      result, 
+      result,
     });
   },
 };

@@ -27,7 +27,7 @@ export default {
       {
         text: `Pong! 🏓\nLatensi: ${latency} ms`,
       },
-      { edit: sentMsg.key },
+      { edit: sentMsg.key }
     );
 
     events.emit('featureUsed', {
